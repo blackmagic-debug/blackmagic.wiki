@@ -7,7 +7,7 @@ Features:
 * Interface to the host computer is a standard USB CDC ACM device (virtual serial port), which does not require special drivers on Linux or OS X.
 * Implements the GDB extended remote debugging protocol for seamless integration with the GNU debugger and other GNU development tools.
 * Implements USB DFU class for easy firmware upgrade as updates become available.
-* Works with both Windows, Linux and Mac environments.
+* Works with Windows, Linux and Mac environments.
 
 The Black Magic Probe allows you to:
 * Load your application into the target Flash memory or RAM.
