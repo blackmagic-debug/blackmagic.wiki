@@ -50,6 +50,13 @@ over USB:
 The device should reset and re-enumerate as a CDC-ACM device implementing
 the GDB protocol.
 
+###  Alternative Hardware
+
+A number of users have contributed alternative hardware designs that are compatible with the native firmware.
+Some of these designs are in [hardware/contrib](https://github.com/blacksphere/blackmagic/tree/master/hardware/contrib).  Check the README files for details.
+
+There have also been efforts to port the firmware to other hardware platforms, most notably the ST-Link and discovery boards, as these are very cheap and common.  See [this tutorial](http://embdev.net/articles/STM_Discovery_as_Black_Magic_Probe).
+
 ###  Compiling as a PC application using FT2232 hardware 
 The Black Magic application can also be compiled as a native PC application
 which will use an FT2232 device to implement the physical JTAG interface.
@@ -57,7 +64,7 @@ This is not the intended mode of operation, but is useful for debugging,
 experimentation, and if you don't have the actual hardware.
 
 First, get the VID/PID for your FT2232 device using 'lsusb'.  Edit the file
-'src/libftdi/platform.h' and change the VID/PID to match your hardware. 
+`src/platforms/libftdi/platform.h` and change the VID/PID to match your hardware. 
 Compile the application with the command:
 ```
 make PROBE_HOST=libftdi
