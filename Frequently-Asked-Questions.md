@@ -10,6 +10,18 @@ Memory map and flash programming are supported for these specific implementation
 * Nordic: nRF51 
 * Luminary Micro / TI: LM3Sxxxx
 
+### Where can I get the hardware?
+
+The official Black Magic Probe from Black Sphere Technologies is available from these distributors:
+ * USA: [TRI Quadshot store](http://transition-robotics.com/products/black-magic-probe-mini)
+ * USA: [Tag-Connect](http://www.tag-connect.com/BSD)
+ * USA: [1BitSquared](http://1bitsquared.com/collections/frontpage/products/black-magic-probe)
+ * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
+
+### Are binary firmware images available for download?
+
+Automatically built firmware images for the official hardware are [here](http://blacksphere.co.nz/builds/).
+
 ### How can I access memory mapped I/O from GDB?
 
 The peripheral registers are not included in the memory map provided to GDB.
