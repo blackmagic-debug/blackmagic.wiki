@@ -10,7 +10,7 @@ stream.  To connect your ARM GDB to the target device use the following commands
 The command `mon swdp_scan` may be used to use the Serial-Wire Debug Protocol instead of JTAG to connect to the target.
 
 Once attached, all the standard GDB commands may be used to start and control
-the execution of the embedded application.
+the execution of the embedded application.  [[Useful GDB Commands]] provides a quick introduction.
 
 Note: On Mac OS X use the `/dev/cu.usbmodem<somenumber>`. Don't use the tty version of this device as this one will freeze gdb when it tries to open it.
 
