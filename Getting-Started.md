@@ -1,4 +1,31 @@
-To use the Black Magic Probe, you will need an ARM cross toolchain for developing and debugging embedded ARM Cortex applications on your computer.  The [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded) toolchain is recommended.
+### Get a Black Magic Probe
+If you don't have one already, you'll need to [get a Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki/Frequently-Asked-Questions#where-can-i-get-the-hardware).
+
+### Connecting to your computer
+Connect the Black Magic Probe to your computer's USB port with mini USB cable.  When connected via USB, the Black Magic probe will enumerate as a CDC-ACM device which the OS should present as a tty device or serial port.
+
+On Linux you can check the kernel log to find the device that was allocated:
+```
+user@host ~ $ dmesg
+usb 1-1.1: new full-speed USB device number 58 using ehci-pci
+usb 1-1.1: New USB device found, idVendor=1d50, idProduct=6018
+usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+usb 1-1.1: Product: Black Magic Probe
+usb 1-1.1: Manufacturer: Black Sphere Technologies
+usb 1-1.1: SerialNumber: DDE6C7C4
+cdc_acm 1-1.1:1.0: This device cannot do calls on its own. It is not a modem.
+cdc_acm 1-1.1:1.0: ttyACM0: USB ACM device
+cdc_acm 1-1.1:1.2: This device cannot do calls on its own. It is not a modem.
+cdc_acm 1-1.1:1.2: ttyACM1: USB ACM device
+```
+The first interface provides the GDB server, and the second provides a USB to UART adapter.
+
+On Windows, when you first connect, you will be prompted to install a driver.  You can get download the driver [here](http://www.blacksphere.co.nz/downloads/driver.w32.zip).  To find the allocated ports, check the Device Manager:
+
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/device_manager.png)
+
+### Connecting to the software
+To use the Black Magic Probe, you will need an ARM cross toolchain for developing and debugging embedded ARM Cortex applications on your computer.  The [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded) toolchain is recommended.  The toolchain will include the GNU Debugger, GDB, for debugging ARM applications.
 ```
 user@host ~ $ arm-none-eabi-gdb
 GNU gdb (GNU Tools for ARM Embedded Processors) 7.6.0.20140228-cvs
@@ -13,8 +40,7 @@ For bug reporting instructions, please see:
 (gdb) 
 ```
 
-When connected via USB, the Black Magic probe will enumerate as a CDC-ACM device which the OS should present as a tty device or serial port.  The GDB remote debugging protocol is implemented over this virtual character
-stream.  To connect your ARM GDB to the target device use the following commands:
+The GDB remote debugging protocol is implemented over the Black Magic Probe's CDC-ACM interface.  To connect your ARM GDB to the target device use the following commands:
 ```
 (gdb) target extended-remote /dev/ttyACM0
 Remote debugging using /dev/ttyACM0
@@ -39,6 +65,8 @@ the execution of the embedded application.  [[Useful GDB Commands]] provides a q
 
 Note: On Mac OS X use the `/dev/cu.usbmodem<somenumber>`. Don't use the tty version of this device as this one will freeze gdb when it tries to open it.
 
-A Windows driver is available [here](http://www.blacksphere.co.nz/downloads/driver.w32.zip).
-After installing the driver, the device should appear in the device manager as a serial port (COMx).
-Use this instead of `/dev/ttyACM0` on Windows.
+On Windows, use the the COM port instead of `/dev/ttyACM0`.  For ports >= COM10, add the prefix `\\.\`, for example:
+```
+target extended-remote COM3
+target extended-remote \\.\COM10
+```
