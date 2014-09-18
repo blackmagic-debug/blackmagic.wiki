@@ -18,6 +18,10 @@ The official Black Magic Probe from Black Sphere Technologies is available from 
  * USA: [1BitSquared](http://1bitsquared.com/collections/frontpage/products/black-magic-probe)
  * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
 
+### Are the schematics available in PDF?
+ * [Black Magic Probe Mini](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic_mini.pdf)
+ * [Original Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic-1.0.pdf)
+
 ### Are binary firmware images available for download?
 
 Automatically built firmware images for the official hardware are [here](http://blacksphere.co.nz/builds/).
