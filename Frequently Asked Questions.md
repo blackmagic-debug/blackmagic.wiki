@@ -22,6 +22,11 @@ The official Black Magic Probe from Black Sphere Technologies is available from 
  * [Black Magic Probe Mini](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic_mini.pdf)
  * [Original Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic-1.0.pdf)
 
+### What are those connectors?
+The JTAG/SWD connector is FTSH-105-01-F-DV-K from Samtec ([From Digi-key](http://www.digikey.com/product-detail/en/FTSH-105-01-F-DV-K/FTSH-105-01-F-DV-K-ND/2649974)).
+
+The UART connector is Molex PicoBlade 0532610471. ([From Digi-key](http://www.digikey.com/product-detail/en/0532610471/WM7622CT-ND/699109)).
+
 ### Are binary firmware images available for download?
 
 Automatically built firmware images for the official hardware are [here](http://blacksphere.co.nz/builds/).
