@@ -19,3 +19,7 @@ The Black Magic Probe allows you to:
 * Set up to 6 hardware assisted breakpoints.
 * Set up to 4 hardware assisted read, write or access watchpoints.
 * Set unlimited software breakpoints when executing your application from RAM.
+
+Contact:
+* If you have questions or suggestions feel free to join us on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blacksphere/blackmagic?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+* There is also a [mailinglist](http://sourceforge.net/p/blackmagicdebug/mailman/) 
