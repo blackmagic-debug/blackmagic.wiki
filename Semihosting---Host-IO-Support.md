@@ -6,3 +6,6 @@ If you're going to use stdin, stdout or stderr (e.g. via `printf()`/`scanf()`) a
 void initialise_monitor_handles(void);
 initialise_monitor_handles();
 ```
+
+Chapter 8 of this document describes the low level interface on the ARM side:
+http://infocenter.arm.com/help/topic/com.arm.doc.dui0471c/DUI0471C_developing_for_arm_processors.pdf
