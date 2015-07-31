@@ -32,6 +32,10 @@ blackmagic.bin - Flat binary of the Black Magic debug probe, load at 0x8002000.<
 blackmagic_dfu - ELF binary of the Black Magic DFU bootloader.<br>
 blackmagic_dfu.bin - Flat binary of the DFU bootloader, load at 0x8000000.<br>
 
+#### Programming the native hardware
+
+You can boot the STM32 into the bootloader by pressing the button and connecting the mini USB port. Observe the flashing red led once the STM32 is booted in DFU mode.
+
 If you already have a JTAG/SWD debug probe, that can be used to load these
 binaries to your target hardware.  If not the SystemMemory bootloader can
 be used to load the DFU bootloader:
@@ -43,7 +47,6 @@ See the schematic for more information.
 
 Once the DFU bootloader is loaded, the Black Magic application can be loaded
 over USB:
-(First connect the probe and observe the flashing red led)
 ```
 ../scripts/stm32_mem.py blackmagic.bin
 ```
