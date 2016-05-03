@@ -12,11 +12,12 @@ Memory map and flash programming are supported for these specific implementation
 
 ### Where can I get the hardware?
 
-The official Black Magic Probe from Black Sphere Technologies is available from these distributors:
- * USA: [TRI Quadshot store](http://transition-robotics.com/products/black-magic-probe-mini)
- * USA: [Tag-Connect](http://www.tag-connect.com/BSD)
- * USA: [1BitSquared](http://1bitsquared.com/collections/frontpage/products/black-magic-probe)
+The official Black Magic Probe from Black Sphere Technologies is available from these distributors in alphabetical order:
+ * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe)
  * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
+ * USA: [1BitSquared](http://1bitsquared.com/collections/frontpage/products/black-magic-probe)
+ * USA: [Tag-Connect](http://www.tag-connect.com/BSD)
+ * USA: [Transition Robotics](http://transition-robotics.com/products/black-magic-probe-mini)
 
 ### Are the schematics available in PDF?
  * [Black Magic Probe Mini](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic_mini.pdf)
