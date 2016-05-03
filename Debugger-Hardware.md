@@ -24,6 +24,8 @@ All IO is buffered through a TXS0108 Texas Instruments bidirectional level shift
 
 **Status** Active
 
+**Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
+
 Small version of the Black Magic Probe also known as BMPM1. The form factor was inspired by the Floss JTAG FTDI based adapter. The board offers an ARM Cortex 0.05" 10Pin connector on the top of the board and a Molex Picoblade 4Pin UART serial connector on the back of the board.
 
 The board has a MOSFET to switch 3.3V power supply to the target the same way Black Magic Probe did.
