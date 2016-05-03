@@ -1,6 +1,6 @@
 The Black Magic Probe is a modern, in-application debugging tool for embedded microprocessors. It allows you see what is going on 'inside' an application running on an embedded microprocessor while it executes. It is able to control and examine the state of the target microprocessor using a JTAG or Serial Wire debugging port and on-chip debug logic provided by the microprocessor. The probe connects to a host computer using a standard USB interface. The user is able to control exactly what happens using the GNU source level debugging software, GDB.
 
-Features:
+## Features:
 * Targets ARM Cortex-M based microcontrollers.
 * Connects to the target processor using the JTAG or Serial Wire Debug interface.
 * Provides full debugging functionality, including: watchpoints, flash memory breakpoints, memory and register examination, flash memory programming, etc.
@@ -10,7 +10,7 @@ Features:
 * Implements USB DFU class for easy firmware upgrade as updates become available.
 * Works with Windows, Linux and Mac environments.
 
-The Black Magic Probe allows you to:
+## The Black Magic Probe allows you to:
 * Load your application into the target Flash memory or RAM.
 * Single step through your program.
 * Run your program in real-time and halt on demand.
@@ -20,6 +20,9 @@ The Black Magic Probe allows you to:
 * Set up to 4 hardware assisted read, write or access watchpoints.
 * Set unlimited software breakpoints when executing your application from RAM.
 
-Contact:
+## Getting Hardware:
+The Black Magic Probe firmware supports a large selection host hardware. You can find an in depth description of supported [[Debugger-Hardware]] on it's own wiki page. There is also "native" hardware which you can buy from a few vendors [[listed in the FAQ|Frequently-Asked-Questions#where-can-i-get-the-hardware]]. It was specifically designed with Black Magic Probe in mind.
+
+## Contact:
 * If you have questions or suggestions feel free to join us on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blacksphere/blackmagic?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 * There is also a [mailinglist](http://sourceforge.net/p/blackmagicdebug/mailman/) 
