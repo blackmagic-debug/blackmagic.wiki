@@ -38,7 +38,7 @@ This board does not buffer the JTAG or serial pins in any way, they are connecte
 
 **Status** Active
 
-**Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
+**Source** [[1BitSquared US|http://1bitsquared.com/products/black-magic-probe]]
 
 Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
 
