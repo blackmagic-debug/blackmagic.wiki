@@ -22,7 +22,7 @@ All IO is buffered through a TXS0108 Texas Instruments bidirectional level shift
 
 **Add picture here**
 
-**Status** Active
+**Status** Legacy (not in production)
 
 **Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
 
@@ -36,7 +36,9 @@ This board does not buffer the JTAG or serial pins in any way, they are connecte
 
 **Add picture here**
 
-**Status** In development
+**Status** Active
+
+**Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
 
 Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
 
