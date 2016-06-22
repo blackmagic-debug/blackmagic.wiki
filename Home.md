@@ -21,7 +21,16 @@ The Black Magic Probe is a modern, in-application debugging tool for embedded mi
 * Set unlimited software breakpoints when executing your application from RAM.
 
 ## Getting Hardware:
-The Black Magic Probe firmware supports a large selection host hardware. You can find an in depth description of supported [[Debugger-Hardware]] on it's own wiki page. There is also "native" hardware which you can buy from a few vendors [[listed in the FAQ|Frequently-Asked-Questions#where-can-i-get-the-hardware]]. It was specifically designed with Black Magic Probe in mind.
+The Black Magic Probe firmware supports a large selection host hardware. You can find an in depth description of supported [[Debugger-Hardware]] on it's own wiki page. There is also "native" hardware which you can buy from a few vendors, and it was specifically designed with Black Magic Probe in mind.
+
+The official Black Magic Probe hardware is available from these distributors in alphabetical order:
+ * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe)
+ * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
+ * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Now the new BMPM V2
+ * USA: [Tag-Connect](http://www.tag-connect.com/BSD)
+ * USA: [Transition Robotics](http://transition-robotics.com/products/black-magic-probe-mini)
+
+By buying the official hardware you are supporting the continued development of the Black Magic Probe software. Thank you! :)
 
 ## Contact:
 * If you have questions or suggestions feel free to join us on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blacksphere/blackmagic?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
