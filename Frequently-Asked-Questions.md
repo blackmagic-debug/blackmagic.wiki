@@ -22,7 +22,7 @@ There is experimental support for Cortex-A9 (ARMv7-A architecture).  This is bei
 
 ### Where can I get the hardware?
 
-The official Black Magic Probe from Black Sphere Technologies is available from these distributors in alphabetical order:
+The official Black Magic Probe hardware is available from these distributors in alphabetical order:
  * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe)
  * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
  * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Now the new BMPM V2
