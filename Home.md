@@ -1,7 +1,7 @@
 The Black Magic Probe is a modern, in-application debugging tool for embedded microprocessors. It allows you see what is going on 'inside' an application running on an embedded microprocessor while it executes. It is able to control and examine the state of the target microprocessor using a JTAG or Serial Wire debugging port and on-chip debug logic provided by the microprocessor. The probe connects to a host computer using a standard USB interface. The user is able to control exactly what happens using the GNU source level debugging software, GDB.
 
 ## Features:
-* Targets ARM Cortex-M based microcontrollers.
+* Targets ARM Cortex-M and Cortex-A based microcontrollers.
 * Connects to the target processor using the JTAG or Serial Wire Debug interface.
 * Provides full debugging functionality, including: watchpoints, flash memory breakpoints, memory and register examination, flash memory programming, etc.
 * [[Semihosting / Host IO support]]
