@@ -4,11 +4,21 @@ The Black Magic probe currently supports ARMv6 and ARMv7M architecture targets, 
 Any device with these cores should work with possibly the exception flash memory programming.
 
 Memory map and flash programming are supported for these specific implementations:
-* ST Microelectronics: STM32F1xx, STM32F2xx, STM32F4xx.
-* NXP: LPC8xx, LPC11xx, LPC43xx
-* Atmel: SAM3N, SAM3X, SAM D20
-* Nordic: nRF51 
-* Luminary Micro / TI: LM3Sxxxx
+* `efm32.c`: Silicon Labs EFM32, EZR32 
+* `kinetis.c`: Freescale Kinetis KL25, KL02
+* `lmi.c`: Texas Instruments: LM3S, TM4C
+* `lpc11xx.c`: NXP LPC8xx, LPC11xx
+* `lpc43xx.c`: NXP LPC43xx
+* `nrf51.c`: Nordic nRF51, nRF52 
+* `sam3x.c`: Atmel SAM3N, SAM3X, SAM3S, SAM3U, SAM4S
+* `samd.c`: Atmel SAM D20, D21
+* `stm32f1.c`: ST Microelectronics STM32F0, STM32F1, STM32F3
+* `stm32f4.c`: ST Microelectronics STM32F2, STM32F4.
+* `stm32l0.c`: ST Microelectronics STM32L0, STM32L1
+* `stm32l4.c`: ST Microelectronics STM32L4
+
+There is experimental support for Cortex-A9 (ARMv7-A architecture).  This is being used with success on Xilinx Zynq-7000 SoC.
+
 
 ### Where can I get the hardware?
 
