@@ -5,7 +5,7 @@ Any device with these cores should work with possibly the exception flash memory
 
 Memory map and flash programming are supported for these specific implementations:
 * `efm32.c`: Silicon Labs EFM32, EZR32 
-* `kinetis.c`: Freescale Kinetis KL25, KL02
+* `kinetis.c`: Freescale Kinetis KL25, KL27, KL02
 * `lmi.c`: Texas Instruments: LM3S, TM4C
 * `lpc11xx.c`: NXP LPC8xx, LPC11xx
 * `lpc43xx.c`: NXP LPC43xx
