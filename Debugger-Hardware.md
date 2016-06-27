@@ -14,9 +14,9 @@ The following is a list of official hardware supported by the Native target that
 
 The original first hardware. Offers a legacy ARM JTAG 0.1" 20Pin connector. Some of the pins of the 20Pin connector carry TX and RX of a serial interface. This makes the connector not 100% compatible to a default 20Pin JTAG connector.
 
-The board has a MOSFET to switch 3.3V power supply to the target.
+The board has a physical jumper to switch 3.3V power supply to the target.
 
-All IO is buffered through a TXS0108 Texas Instruments bidirectional level shifter.
+JTAG IO is buffered through a TXS0108 Texas Instruments bidirectional level shifter.  UART signals are connected directy to the STM32.
 
 ## Black Magic Probe Mini V1.0 (BMPM1)
 
@@ -28,7 +28,7 @@ All IO is buffered through a TXS0108 Texas Instruments bidirectional level shift
 
 Small version of the Black Magic Probe also known as BMPM1. The form factor was inspired by the Floss JTAG FTDI based adapter. The board offers an ARM Cortex 0.05" 10Pin connector on the top of the board and a Molex Picoblade 4Pin UART serial connector on the back of the board.
 
-The board has a MOSFET to switch 3.3V power supply to the target the same way Black Magic Probe did.
+The board has a MOSFET to switch 3.3V power supply to the target in place of the jumper on the original Black Magic Probe.
 
 This board does not buffer the JTAG or serial pins in any way, they are connected directly to the STM32.
 
