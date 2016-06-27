@@ -27,10 +27,10 @@ on the command line:
 make CROSS_COMPILE=arm-cortexm3-eabi-
 ```
 This will result in binary files:<br>
-blackmagic - ELF binary of the Black Magic debug probe.<br>
-blackmagic.bin - Flat binary of the Black Magic debug probe, load at 0x8002000.<br>
-blackmagic_dfu - ELF binary of the Black Magic DFU bootloader.<br>
-blackmagic_dfu.bin - Flat binary of the DFU bootloader, load at 0x8000000.<br>
+`blackmagic` - ELF binary of the Black Magic debug probe.<br>
+`blackmagic.bin` - Flat binary of the Black Magic debug probe, load at `0x8002000`.<br>
+`blackmagic_dfu` - ELF binary of the Black Magic DFU bootloader.<br>
+`blackmagic_dfu.bin` - Flat binary of the DFU bootloader, load at `0x8000000`.<br>
 
 #### Programming the native hardware
 
@@ -66,10 +66,8 @@ which will use an FT2232 device to implement the physical JTAG interface.
 This is not the intended mode of operation, but is useful for debugging,
 experimentation, and if you don't have the actual hardware.
 
-First, get the VID/PID for your FT2232 device using 'lsusb'.  Edit the file
-`src/platforms/libftdi/platform.h` and change the VID/PID to match your hardware. 
 Compile the application with the command:
 ```
 make PROBE_HOST=libftdi
 ```
-Running the application 'blackmagic' will start a GDB server on TCP port 2000.
+Running the application `blackmagic -c <cable>` will start a GDB server on TCP port 2000. `<cable>` is a string identifier for your particular FTDI JTAG cable.  See [src/platforms/libftdi/platform.c](https://github.com/blacksphere/blackmagic/blob/master/src/platforms/libftdi/platform.c#L44) for valid options.
