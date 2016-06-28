@@ -4,23 +4,25 @@ Black Magic Probe firmware can be compiled for many different target platforms. 
 
 # Native Hardware
 
-The following is a list of official hardware supported by the Native target that is the default compilation target of Black Magic Probe firmware.
+The following is a list of official hardware supported by the Native target that is the default compilation target of Black Magic Probe firmware.  All revisions of the native hardware work with the same firmware binary.
 
-## Black Magic Probe
+## Black Magic Probe Mini V2.0 (BMPM2)
 
-**Add picture here**
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-top.jpg)
 
-**Status** Legacy (not in production)
+**Status** Active
 
-The original first hardware. Offers a legacy ARM JTAG 0.1" 20Pin connector. Some of the pins of the 20Pin connector carry TX and RX of a serial interface. This makes the connector not 100% compatible to a default 20Pin JTAG connector.
+**Source** [[1BitSquared US|http://1bitsquared.com/products/black-magic-probe]]
 
-The board has a physical jumper to switch 3.3V power supply to the target.
+Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
 
-JTAG IO is buffered through a TXS0108 Texas Instruments bidirectional level shifter.  UART signals are connected directy to the STM32.
+* Adds TXS0108 level shifter for wider range of targets. This will add support for low voltage targets that run on 1.8V.
+* Uses two MOSFET to prevent powering the BMPM in reverse through the MOSFET body diodes.
+* Uses USB Micro connector as it is by now more wide spread than USB Mini.
 
 ## Black Magic Probe Mini V1.0 (BMPM1)
 
-**Add picture here**
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm1-top.jpg)
 
 **Status** Legacy (not in production)
 
@@ -32,19 +34,17 @@ The board has a MOSFET to switch 3.3V power supply to the target in place of the
 
 This board does not buffer the JTAG or serial pins in any way, they are connected directly to the STM32.
 
-## Black Magic Probe Mini V2.0 (BMPM2)
+## Black Magic Probe
 
-**Add picture here**
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmp1-top.jpg)
 
-**Status** Active
+**Status** Legacy (not in production)
 
-**Source** [[1BitSquared US|http://1bitsquared.com/products/black-magic-probe]]
+The original first hardware. Offers a legacy ARM JTAG 0.1" 20Pin connector. Some of the pins of the 20Pin connector carry TX and RX of a serial interface. This makes the connector not 100% compatible to a default 20Pin JTAG connector.
 
-Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
+The board has a physical jumper to switch 3.3V power supply to the target.
 
-* Adds TXS0108 level shifter for wider range of targets. This will add support for low voltage targets that run on 1.8V.
-* Uses two MOSFET to prevent powering the BMPM in reverse through the MOSFET body diodes.
-* Uses USB Micro connector as it is by now more wide spread than USB Mini.
+JTAG IO is buffered through a TXS0108 Texas Instruments bidirectional level shifter.  UART signals are connected directy to the STM32.
 
 # FTDI target
 
