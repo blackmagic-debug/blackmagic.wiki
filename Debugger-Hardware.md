@@ -9,6 +9,7 @@ The following is a list of official hardware supported by the Native target that
 ## Black Magic Probe Mini V2.0 (BMPM2)
 
 ![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-top.jpg)
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-bottom.jpg)
 
 **Status** Active
 
@@ -23,6 +24,7 @@ Same form factor as the predecessor BMPM1. Following is a list of main differenc
 ## Black Magic Probe Mini V1.0 (BMPM1)
 
 ![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm1-top.jpg)
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm1-bottom.jpg)
 
 **Status** Legacy (not in production)
 
