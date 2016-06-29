@@ -1,6 +1,6 @@
 ### What targets are currently supported?
 
-The Black Magic probe currently supports ARMv6 and ARMv7M architecture targets, specifically Cortex-M0, Cortex-M3 and Cortex-M4.
+The Black Magic probe currently supports ARMv6-M and ARMv7-M architecture targets, specifically Cortex-M0, Cortex-M3 and Cortex-M4.
 Any device with these cores should work with possibly the exception flash memory programming.
 
 Memory map and flash programming are supported for these specific implementations:
