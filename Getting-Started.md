@@ -20,7 +20,7 @@ cdc_acm 1-1.1:1.2: ttyACM1: USB ACM device
 ```
 The first interface provides the GDB server, and the second provides a USB to UART adapter.
 
-On Windows, when you first connect, you will be prompted to install a driver.  You can get download the driver [here](http://www.blacksphere.co.nz/downloads/driver.w32.zip).  To find the allocated ports, check the Device Manager:
+On Windows, when you first connect, you will be prompted to install a driver.  You can download the driver [here](http://www.blacksphere.co.nz/downloads/driver.w32.zip).  To find the allocated ports, check the Device Manager:
 
 ![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/device_manager.png)
 
