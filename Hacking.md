@@ -21,7 +21,7 @@ git submodule update
 To build the firmware for the standard hardware platform run 'make' in the
 src directory.  You will require a GCC cross compiler for ARM Cortex-M3 
 targets. A good option is [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded).
-The default makefile assumes the target is arm-none-eabi-, but you can override this
+The default makefile assumes the target prefix is `arm-none-eabi-`, but you can override this
 on the command line:
 ```
 make CROSS_COMPILE=arm-cortexm3-eabi-
@@ -34,7 +34,7 @@ This will result in binary files:<br>
 
 #### Programming the native hardware
 
-You can boot the STM32 into the bootloader by pressing the button and connecting the mini USB port. Observe the flashing red led once the STM32 is booted in DFU mode.
+You can boot the STM32 into the bootloader by pressing the button and connecting the USB port. Observe the flashing red led once the STM32 is booted in DFU mode.
 
 If you already have a JTAG/SWD debug probe, that can be used to load these
 binaries to your target hardware.  If not the SystemMemory bootloader can
