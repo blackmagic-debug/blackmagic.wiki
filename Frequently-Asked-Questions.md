@@ -13,7 +13,7 @@ Memory map and flash programming are supported for these specific implementation
 * `sam3x.c`: Atmel SAM3N, SAM3X, SAM3S, SAM3U, SAM4S
 * `samd.c`: Atmel SAM D20, D21
 * `stm32f1.c`: ST Microelectronics STM32F0, STM32F1, STM32F3
-* `stm32f4.c`: ST Microelectronics STM32F2, STM32F4, STM32F7.
+* `stm32f4.c`: ST Microelectronics STM32F2, STM32F4, STM32F7
 * `stm32l0.c`: ST Microelectronics STM32L0, STM32L1
 * `stm32l4.c`: ST Microelectronics STM32L4
 
