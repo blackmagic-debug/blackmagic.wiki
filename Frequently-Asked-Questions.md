@@ -18,7 +18,7 @@ Memory map and flash programming are supported for these specific implementation
 * `stm32l0.c`: ST Microelectronics STM32L0, STM32L1
 * `stm32l4.c`: ST Microelectronics STM32L4
 
-There is experimental support for Cortex-A9 (ARMv7-A architecture).  This is being used with success on Xilinx Zynq-7000 SoC.
+There is experimental support for Cortex-A (ARMv7-A architecture).  This is being used with success on Xilinx Zynq-7000 SoC (Dual-core Cortex-A9) and Raspberry Pi 2 (Quad-core Cortex-A7).
 
 
 ### Where can I get the hardware?
