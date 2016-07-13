@@ -1,6 +1,6 @@
-The Black Magic Probe consists of both hardware and firmware components.
-The hardware design resides in the 'hardware' directory and the firmware
-resides in the 'src' directory.
+The Black Magic Probe consists of both hardware and firmware components.  Both are under open-source licenses and available on Github.
+- Firmware: https://github.com/blacksphere/blackmagic (GPLv3)
+- Hardware: https://github.com/blacksphere/blackmagic-hardware (CC-BY-SA)
 
 ###  Getting the project source 
 The project resides in a [GitHub git repository](https://github.com/blacksphere/blackmagic)
@@ -56,7 +56,7 @@ the GDB protocol.
 ###  Alternative Hardware
 
 A number of users have contributed alternative hardware designs that are compatible with the native firmware.
-Some of these designs are in [hardware/contrib](https://github.com/blacksphere/blackmagic/tree/master/hardware/contrib).  Check the README files for details.
+Some of these designs are in the [hardware repo](https://github.com/blacksphere/blackmagic-hardware/tree/master/contrib).  Check the README files for details.
 
 There have also been efforts to port the firmware to other hardware platforms, most notably the ST-Link and discovery boards, as these are very cheap and common.  See [this tutorial](http://embdev.net/articles/STM_Discovery_as_Black_Magic_Probe).
 
