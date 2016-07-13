@@ -70,3 +70,8 @@ On Windows, use the the COM port instead of `/dev/ttyACM0`.  For ports >= COM10,
 target extended-remote COM3
 target extended-remote \\.\COM10
 ```
+
+### Getting started with open-source Cortex-M development
+- See [this presentatino](https://github.com/gsmcmullin/embedded-demo/blob/master/slides.pdf), porting a basic Unix program to an embedded Cortex-M3 using [libopencm3](http://libopencm3.org/).
+- The [gcc-arm-embedded readme](https://launchpadlibrarian.net/268329726/readme.txt) is also worth a read.
+
