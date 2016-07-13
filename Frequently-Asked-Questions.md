@@ -8,6 +8,7 @@ Memory map and flash programming are supported for these specific implementation
 * `kinetis.c`: Freescale Kinetis KL25, KL27, KL02
 * `lmi.c`: Texas Instruments: LM3S, TM4C
 * `lpc11xx.c`: NXP LPC8xx, LPC11xx
+* `lpc15xx.c`: NXP LPC15xx
 * `lpc43xx.c`: NXP LPC43xx
 * `nrf51.c`: Nordic nRF51, nRF52 
 * `sam3x.c`: Atmel SAM3N, SAM3X, SAM3S, SAM3U, SAM4S
