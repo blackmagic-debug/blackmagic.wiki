@@ -32,27 +32,6 @@ This will result in binary files:<br>
 `blackmagic_dfu` - ELF binary of the Black Magic DFU bootloader.<br>
 `blackmagic_dfu.bin` - Flat binary of the DFU bootloader, load at `0x8000000`.<br>
 
-#### Programming the native hardware
-
-You can boot the STM32 into the bootloader by pressing the button and connecting the USB port. Observe the flashing red led once the STM32 is booted in DFU mode.
-
-If you already have a JTAG/SWD debug probe, that can be used to load these
-binaries to your target hardware.  If not the SystemMemory bootloader can
-be used to load the DFU bootloader:
-```
-../scripts/bootprog.py blackmagic_dfu.bin
-```
-This requires an appropriate cable to connect the PC serial port to the probe.
-See the schematic for more information.
-
-Once the DFU bootloader is loaded, the Black Magic application can be loaded
-over USB:
-```
-../scripts/stm32_mem.py blackmagic.bin
-```
-The device should reset and re-enumerate as a CDC-ACM device implementing
-the GDB protocol.
-
 ###  Alternative Hardware
 
 A number of users have contributed alternative hardware designs that are compatible with the native firmware.
