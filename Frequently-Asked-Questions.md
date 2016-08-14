@@ -57,12 +57,12 @@ In most cases because they use different specifications of JTAG debug ports. We 
 
 ### Why is Raspberry Pi 1 not supported?
 
-Because it is an old ARM TDMI architecture, that is not compitable with ADIv5. (if you want to work on adding support for this contact us on (https://gitter.im/blacksphere/blackmagic)[Gitter] we have some sample code that needs work, if you want to dig deep into protocol spec sheets this is a project for you. :) )
+Because it is an old ARM TDMI architecture, that is not compitable with ADIv5. (if you want to work on adding support for this contact us on [Gitter](https://gitter.im/blacksphere/blackmagic) we have some sample code that needs work, if you want to dig deep into protocol spec sheets this is a project for you. :) )
 
 ### Why is Raspberry PI 3 not supported?
 
-Because it is a 64Bit chip. We are working on adding 64bit support but it is not trivial. If you want to help with that contact us on (https://gitter.im/blacksphere/blackmagic)[Gitter].
+Because it is a 64Bit chip. We are working on adding 64bit support but it is not trivial. If you want to help with that contact us on [Gitter](https://gitter.im/blacksphere/blackmagic).
 
 ### Why is Beagle Bone Black not supported?
 
-Because Texas Instruments.... but we are working on it. :) If you want to help with that contact us on (https://gitter.im/blacksphere/blackmagic)[Gitter].
+Because Texas Instruments.... but we are working on it. :) If you want to help with that contact us on [Gitter](https://gitter.im/blacksphere/blackmagic).
