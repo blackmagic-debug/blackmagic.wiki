@@ -50,3 +50,19 @@ It is suggested that you add the command `set mem inaccessible-by-default off` t
 your '.gdbinit' file.  That will allow you to access addresses outside of
 the memory map.  It will treat anything outside of the memory map as
 RAM.
+
+### Why is XXX not supported?
+
+In most cases because they use different specifications of JTAG debug ports. We currently only support ADIv5 devices.
+
+### Why is Raspberry Pi 1 not supported?
+
+Because it is an old ARM TDMI architecture, that is not compitable with ADIv5. (if you want to work on adding support for this contact us on (https://gitter.im/blacksphere/blackmagic)[Gitter] we have some sample code that needs work, if you want to dig deep into protocol spec sheets this is a project for you. :) )
+
+### Why is Raspberry PI 3 not supported?
+
+Because it is a 64Bit chip. We are working on adding 64bit support but it is not trivial. If you want to help with that contact us on (https://gitter.im/blacksphere/blackmagic)[Gitter].
+
+### Why is Beagle Bone Black not supported?
+
+Because Texas Instruments.... but we are working on it. :) If you want to help with that contact us on (https://gitter.im/blacksphere/blackmagic)[Gitter].
