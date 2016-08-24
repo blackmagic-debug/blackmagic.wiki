@@ -32,6 +32,11 @@ monitor swdp_scan
 ```
 These commands instruct the Black Magic Probe to scan for connected target devices using the JTAG or SWD interfaces.  Any currently connected target will be detached by this command.
 
+```
+monitor tpwr enable
+```
+Using black magic probe v2, there is a voltage translator present. By default, the voltage translator is off, and expects a Vtarget voltage present. If Vtarget is not connected to the target board, use the tpwr enable command to power translator with the onboard 3.3V regulator.
+
 ### Attaching to a target
 ```
 attach <n>
