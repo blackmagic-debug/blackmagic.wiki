@@ -64,6 +64,14 @@ Then unplug / replug the probe, or restart the computer.
 
 Now you can access the probe at the stable names `/dev/ttyBmpGdb` and `/dev/ttyBmpTarg`.
 
+### I want to connect to a Black Magic Probe on another machine.
+
+You can use netcat.  On the machine with the probe connected, make a little TCP server on port 2000 with this command:
+
+    nc -l 2000 > /dev/ttyBmpGdb < /dev/ttyBmbGdb
+
+In gdb on the remote machine, connect with `target extended-remote hostname:2000` where `hostname` is the name or IP address of the machine running the probe.
+
 ### Why is XXX not supported?
 
 In most cases because they use different specifications of JTAG debug ports. We currently only support ADIv5 devices.
