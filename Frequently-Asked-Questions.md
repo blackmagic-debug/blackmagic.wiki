@@ -51,6 +51,19 @@ your '.gdbinit' file.  That will allow you to access addresses outside of
 the memory map.  It will treat anything outside of the memory map as
 RAM.
 
+### It's annoying to look up an always-changing device name on Linux.
+
+Create a file named `/etc/udev/rules.d/99-blackmagic.rules` with the following contents:
+
+    # Black Magic Probe
+    # there are two connections, one for GDB and one for uart debugging
+      SUBSYSTEM=="tty", ATTRS{interface}=="Black Magic GDB Server", SYMLINK+="ttyBmpGdb"
+      SUBSYSTEM=="tty", ATTRS{interface}=="Black Magic UART Port", SYMLINK+="ttyBmpTarg"
+
+Then unplug / replug the probe, or restart the computer.
+
+Now you can access the probe at the stable names `/dev/ttyBmpGdb` and `/dev/ttyBmpTarg`.
+
 ### Why is XXX not supported?
 
 In most cases because they use different specifications of JTAG debug ports. We currently only support ADIv5 devices.
