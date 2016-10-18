@@ -4,13 +4,13 @@ The Black Magic probe currently supports ARMv6-M and ARMv7-M architecture target
 Any device with these cores should work with possibly the exception flash memory programming.
 
 Memory map and flash programming are supported for these specific implementations:
-* `efm32.c`: Silicon Labs EFM32, EZR32 
+* `efm32.c`: Silicon Labs EFM32, EZR32
 * `kinetis.c`: Freescale Kinetis KL25, KL27, KL02
 * `lmi.c`: Texas Instruments: LM3S, TM4C
 * `lpc11xx.c`: NXP LPC8xx, LPC11xx
 * `lpc15xx.c`: NXP LPC15xx
 * `lpc43xx.c`: NXP LPC43xx
-* `nrf51.c`: Nordic nRF51, nRF52 
+* `nrf51.c`: Nordic nRF51, nRF52
 * `sam3x.c`: Atmel SAM3N, SAM3X, SAM3S, SAM3U, SAM4S
 * `samd.c`: Atmel SAM D20, D21
 * `stm32f1.c`: ST Microelectronics STM32F0, STM32F1, STM32F3
@@ -31,6 +31,7 @@ The official Black Magic Probe hardware is available from these distributors in 
  * USA: [Transition Robotics](http://transition-robotics.com/products/black-magic-probe-mini)
 
 ### Are the schematics available in PDF?
+ * [Black Magic Probe Mini v2](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_0f_schematic.pdf)
  * [Black Magic Probe Mini](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic_mini.pdf)
  * [Original Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic-1.0.pdf)
 
