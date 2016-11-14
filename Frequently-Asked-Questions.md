@@ -70,7 +70,7 @@ Now you can access the probe at the stable names `/dev/ttyBmpGdb` and `/dev/ttyB
 You can use stty and netcat.  On the machine with the probe connected, make a little TCP server on port 2000 with these commands:
 
     stty -F /dev/ttyBmpGdb raw -onlcr -iexten -echo -echoe -echok -echoctl -echoke
-    nc -l 2000 > /dev/ttyBmpGdb < /dev/ttyBmbGdb
+    nc -kl 2000 > /dev/ttyBmpGdb < /dev/ttyBmbGdb
 
 In gdb on the remote machine, connect with `target extended-remote hostname:2000` where `hostname` is the name or IP address of the machine running the probe.
 
