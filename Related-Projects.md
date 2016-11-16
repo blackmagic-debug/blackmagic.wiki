@@ -1,5 +1,5 @@
 Projects useful to BMP users:
-- [atom-gdb-debugger](https://atom.io/packages/atom-gdb-debugger) - GDB integration for the Atom editor
+- [atom-gdb-debugger](https://atom.io/packages/atom-gdb-debugger) - GDB integration for Github's [Atom editor](https://atom.io/)
 - [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded) - GNU ARM Embedded Toolchain
 - [libopencm3](http://libopencm3.org/) ([on Github](https://github.com/libopencm3/libopencm3)) - Open source Cortex-M microcontroller library ([examples](https://github.com/libopencm3/libopencm3-examples))
 - [gdb](https://www.gnu.org/software/gdb/) - The GNU Project Debugger
