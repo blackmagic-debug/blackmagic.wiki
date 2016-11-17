@@ -16,7 +16,13 @@ Supported JTAG devices are defined here: https://github.com/blacksphere/blackmag
 The `.handler` function is called when a device IDCODE matches `.idcode` with `.idmask` applied.
 It is the responsibility of the handler function to instantiate a new target with `target_new` and fill in the access methods.
 
-# ARM implementations
+These functions provide access to the JTAG IR and DR registers:
+```c
+void jtag_dev_write_ir(jtag_dev_t *dev, uint32_t ir);
+void jtag_dev_shift_dr(jtag_dev_t *dev, uint8_t *dout, const uint8_t *din, int ticks);
+```
+
+# ARM implementations (ADIv5)
 This table is a list of known Coresight CIDR and PIDR values:
 https://github.com/blacksphere/blackmagic/blob/master/src/target/adiv5.c#L156
 
@@ -35,19 +41,20 @@ These probe functions should probe the target device, add any memories they supp
 The ADIv5 interface does not directly provide a way to write to flash. It's implemented differently for different target devices.  This is done by filling in the function pointers in a `struct target_flash` structure and calling `target_add_flash` on the target in the device specific probe function.
 ```c
 struct target_flash {
-        target_addr start;      /* Base address for this block of flash memory */
-        size_t length;          /* Length of this block of flash memory */
-        size_t blocksize;       /* Erase sector size for this block of flash memory */
-        flash_erase_func erase; /* Function pointer to flash erase function.
-                                   Called with address and length aligned on .blocksize */
-        flash_write_func write; /* Function pointer to flash write function.
-                                   Called with address and length aligned according to .align,
-                                   and padded with value in .erased. */
-        flash_done_func done;   /* Called at the end of flash operations,
-                                   after all calls to .write */
-        int align;              /* Alignment of buffer for .write */
-        uint8_t erased;         /* Buffer pad value for .write */
-}
+    target_addr start;      /* Base address for this block of flash memory */
+    size_t length;          /* Length of this block of flash memory */
+    size_t blocksize;       /* Erase sector size for this block of flash memory */
+    flash_erase_func erase; /* Function pointer to flash erase function.
+                               Called with address and length aligned on .blocksize */
+    flash_write_func write; /* Function pointer to flash write function.
+                               Called with address and length aligned according to .align,
+                               and padded with value in .erased. */
+    flash_done_func done;   /* Called at the end of flash operations,
+                               after all calls to .write */
+    int align;              /* Alignment of buffer for .write */
+    uint8_t erased;         /* Buffer pad value for .write */
+    ...
+};
 ```
 
 There are a few basic patterns for how this is done in practice:
@@ -63,13 +70,13 @@ in the `target_flash` structure.  To make use of this mechanism, the `.write` an
 assigned to `target_flash_write_buffered` and `target_flash_done_buffered` respectively.
 ```c
 struct target_flash {
-        ...
-        /* For buffered flash */
-        size_t buf_size;            /* Size of buffer for buffered operations */
-        flash_write_func write_buf; /* Function pointer to buffered flash write function.
-                                       Called with address aligned according to .buf_size,
-                                       and padded with value in .erased.  The buffer
-                                       will always be exactly .buf_size bytes */
+    ...
+    /* For buffered flash */
+    size_t buf_size;            /* Size of buffer for buffered operations */
+    flash_write_func write_buf; /* Function pointer to buffered flash write function.
+                                   Called with address aligned according to .buf_size,
+                                   and padded with value in .erased.  The buffer
+                                   will always be exactly .buf_size bytes */
 };
 ```
 
