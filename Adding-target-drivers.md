@@ -17,9 +17,10 @@ The `.handler` function is called when a device IDCODE matches `.idcode` with `.
 It is the responsibility of the handler function to instantiate a new target with `target_new` and fill in the access methods.
 
 # ARM implementations
+This table is a list of known Coresight CIDR and PIDR values:
 https://github.com/blacksphere/blackmagic/blob/master/src/target/adiv5.c#L156
 
-This table is a list of known Coresight CIDR, PIDR values.  The ROM table is read from the ADIv5 Mem-AP, and the appropriate probe function is called here https://github.com/blacksphere/blackmagic/blob/master/src/target/adiv5.c#L323
+The ROM table is read from the ADIv5 Mem-AP, and the appropriate probe function is called here: https://github.com/blacksphere/blackmagic/blob/master/src/target/adiv5.c#L323
 
 There is currently support for:
 - ARMv6-M/ARMv7-M ([cortexm.c](https://github.com/blacksphere/blackmagic/blob/master/src/target/cortexm.c))
