@@ -25,10 +25,10 @@ There is currently support for:
 - ARMv6-M/ARMv7-M ([cortexm.c](https://github.com/blacksphere/blackmagic/blob/master/src/target/cortexm.c))
 - ARMv7-A ([cortexa.c](https://github.com/blacksphere/blackmagic/blob/master/src/target/cortexa.c))
 
-The generic Cortex-M driver calls probe function for each supported vendor device:
+The generic Cortex-M driver calls probe functions for each supported vendor device:
 https://github.com/blacksphere/blackmagic/blob/master/src/target/cortexm.c#L257
 
-These probe function should probe the target device, add any memories they support with `target_add_ram` and `target_add_flash`, and return `true` for any device they support, or return `false` otherwise.
+These probe functions should probe the target device, add any memories they support with `target_add_ram` and `target_add_flash`, and return `true` for any device they support, or return `false` otherwise.
 
 # Flash programming
 The ADIv5 interface does not directly provide a way to write to flash. It's implemented differently for different target devices.  This is done by filling in the function pointers in a `struct target_flash` structure and calling `target_add_flash` on the target in the device specific probe function.
