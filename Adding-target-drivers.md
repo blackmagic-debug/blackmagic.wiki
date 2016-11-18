@@ -8,7 +8,7 @@ This is the public API, used by the GDB server.  Nothing outside of this header 
 # Internal target API
 https://github.com/blacksphere/blackmagic/blob/master/src/target/target_internal.h
 
-Structure definitions and convenience function for use in target implementations.  Specific target implementations fill in the function pointers in these structures for their device specific implementations
+Structure definitions and convenience functions for use in target implementations.  Specific target implementations fill in the function pointers in these structures for their device specific implementations
 
 # Raw JTAG Devices
 Supported JTAG devices are defined here: https://github.com/blacksphere/blackmagic/blob/master/src/target/jtag_scan.c#L35
