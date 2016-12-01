@@ -67,7 +67,7 @@ There are a few basic patterns for how this is done in practice:
 ### Buffered Flash model
 For devices than can only efficiently program flash sectors of a fixed size there is some additional support
 in the `target_flash` structure.  To make use of this mechanism, the `.write` and `.done` pointers must be
-assigned to `target_flash_write_buffered` and `target_flash_done_buffered` respectively.
+assigned to `target_flash_write_buffered` and `target_flash_done_buffered` respectively.  The `.align` field should be left set to zero when using the buffered flash model.
 ```c
 struct target_flash {
     ...
