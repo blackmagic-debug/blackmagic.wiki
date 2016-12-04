@@ -24,6 +24,8 @@ There is experimental support for Cortex-A (ARMv7-A architecture).  This is bein
 
 ### Where can I get the hardware?
 
+Back us on [Kickstarter](https://www.kickstarter.com/projects/esden/1bitsy-and-black-magic-probe-demystifying-arm-prog)!
+
 The official Black Magic Probe hardware is available from these distributors in alphabetical order:
  * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe)
  * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
