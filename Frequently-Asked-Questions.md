@@ -91,4 +91,4 @@ Because it is a 64Bit chip. We are working on adding 64bit support but it is not
 
 ### Why is Beagle Bone Black not supported?
 
-Because Texas Instruments.... but we are working on it. :) If you want to help with that contact us on [Gitter](https://gitter.im/blacksphere/blackmagic).
+Because Texas Instruments.... but we are working on it. :) If you want to help with that contact us on [Gitter](https://gitter.im/blacksphere/blackmagic).  See [issue #166](https://github.com/blacksphere/blackmagic/issues/166) for details.
