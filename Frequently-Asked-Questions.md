@@ -12,6 +12,7 @@ Memory map and flash programming are supported for these specific implementation
 * `lpc43xx.c`: NXP LPC43xx
 * `nrf51.c`: Nordic nRF51, nRF52
 * `sam3x.c`: Atmel SAM3N, SAM3X, SAM3S, SAM3U, SAM4S
+* `sam4l.c`: Atmel SAM4L
 * `samd.c`: Atmel SAM D20, D21
 * `stm32f1.c`: ST Microelectronics STM32F0, STM32F1, STM32F3
 * `stm32f4.c`: ST Microelectronics STM32F2, STM32F4, STM32F7
