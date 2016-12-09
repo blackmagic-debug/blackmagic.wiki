@@ -18,7 +18,7 @@ git submodule update
 ```
 
 ### Compiling for the native hardware
-To build the firmware for the standard hardware platform run 'make' in the
+To build the firmware for the standard hardware platform run `make` in the
 top-level directory.  You will require a GCC cross compiler for ARM Cortex-M3 
 targets. A good option is [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded).
 The default makefile assumes the target prefix is `arm-none-eabi-`, but you can override this
