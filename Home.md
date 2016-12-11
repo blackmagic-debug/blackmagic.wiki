@@ -26,7 +26,7 @@ The Black Magic Probe is a modern, in-application debugging tool for embedded mi
 * Set unlimited software breakpoints when executing your application from RAM.
 
 ## Getting Hardware:
-The Black Magic Probe firmware supports a large selection host hardware. You can find an in depth description of supported [[Debugger-Hardware]] on it's own wiki page. There is also "native" hardware which you can buy from a few vendors, and it was specifically designed with Black Magic Probe in mind.
+The Black Magic Probe firmware supports a large selection of host hardware. You can find an in depth description of supported [[Debugger-Hardware]] on its own wiki page. There is also "native" hardware which you can buy from a few vendors, and it was specifically designed with Black Magic Probe in mind.
 
 The official Black Magic Probe hardware is available from these distributors in alphabetical order:
  * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe)
