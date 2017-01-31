@@ -27,9 +27,10 @@ There is experimental support for Cortex-A (ARMv7-A architecture).  This is bein
 Back us on [Kickstarter](https://www.kickstarter.com/projects/esden/1bitsy-and-black-magic-probe-demystifying-arm-prog)!
 
 The official Black Magic Probe hardware is available from these distributors in alphabetical order:
- * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe)
+ * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe) Black Magic Probe V2
  * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
- * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Now the new BMPM V2
+ * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Black Magic Probe V2
+ * USA: [Hackerwarehouse](http://hackerwarehouse.com/product/black-magic-probe-v2/) Black Magic Probe V2
  * USA: [Tag-Connect](http://www.tag-connect.com/BSD)
  * USA: [Transition Robotics](http://transition-robotics.com/products/black-magic-probe-mini)
 
