@@ -38,10 +38,42 @@ The official Black Magic Probe hardware is available from these distributors in 
  * [Black Magic Probe Mini](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic_mini.pdf)
  * [Original Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic-1.0.pdf)
 
-### What are those connectors?
-The JTAG/SWD connector is FTSH-105-01-F-DV-K from Samtec ([From Digi-key](http://www.digikey.com/product-detail/en/FTSH-105-01-F-DV-K/FTSH-105-01-F-DV-K-ND/2649974)).
+### What are those JTAG/SWD connectors and cables?
+The JTAG/SWD connector is FTSH-105-01-F-DV-K from Samtec (Buy: [Digi-key](http://www.digikey.com/product-detail/en/FTSH-105-01-F-DV-K/FTSH-105-01-F-DV-K-ND/2649974), [1BitSquared](https://1bitsquared.com/products/jtag-swd-smd-connector)).
 
-The UART connector is Molex PicoBlade 0532610471. ([From Digi-key](http://www.digikey.com/product-detail/en/0532610471/WM7622CT-ND/699109)).
+The JTAG/SWD connector is a 0.05" (500mil/1.27mm) pitch, 2 row 10pin connector. The Samtec version is the only one that includes a keying shroud and does not occupy a large space on the PCB. There are other manufacturers that make connectors that can be used too. Here are a few options:
+* Amphenol FCI 20021121-00010C4LF unshrouded SMD (Buy: [Digi-key](https://www.digikey.com/product-detail/en/amphenol-fci/20021121-00010C4LF/609-3695-1-ND/2209147))
+* Amphenol FCI 20021111-00010T4LF unshrouded TH (Buy: [Digi-key](https://www.digikey.com/product-detail/en/amphenol-fci/20021111-00010T4LF/609-3712-ND/2209072))
+* Amphenol FCI 20021521-00010T1LF shrouded SMD (Buy: [Digi-key](https://www.digikey.com/product-detail/en/amphenol-fci/20021521-00010T1LF/609-4054-ND/2414951))
+* Amphenol FCI 20021211-00010T1LF shrouded TH (Buy: [Digi-key](https://www.digikey.com/product-detail/en/amphenol-fci/20021211-00010T1LF/20021211-00010T1LF-ND/4244146))
+* CNC Tech 3220-10-0300-00 shrouded SMD (Buy: [Digi-key](https://www.digikey.com/product-detail/en/cnc-tech/3220-10-0300-00/1175-1629-ND/3883266))
+* CNC Tech 3220-10-0100-00 shrouded TH (Buy: [Digi-key](https://www.digikey.com/product-detail/en/cnc-tech/3220-10-0100-00/1175-1627-ND/3883661))
+* And many many more ... 😸
+
+The JTAG/SWD cable is FFSD-05-D-xx.xx-01-N where the `x` stand for the length of the cable. Common length is 6 inches. (Buy: [Digi-key](https://www.digikey.com/product-detail/en/samtec-inc/FFSD-05-D-06.00-01-N/SAM8218-ND/1106577), [1BitSquared](https://1bitsquared.com/collections/accessories/products/jtag-idc-cable))
+
+You can build your own JTAG/SWD ribbon cable using the following materials. (consider just an example there are many manufacturers making 1.27mm pitch IDC crimps and ribbons)
+* CNC Tech 3230-10-0103-00 IDC crimp with polarizing key. (Buy: [Digi-key](https://www.digikey.com/product-detail/en/cnc-tech/3230-10-0103-00/1175-1646-ND/3883463))
+* 3M 3756/10 0.025" (0.64mm) pitch 10 conductor flat ribbon cable. (Buy: [Digi-key](https://www.digikey.com/product-detail/en/3m/3756-10-100/ME10G-10-ND/5308218))
+
+### What are those UART connectors and cables?
+
+The UART connector is Molex PicoBlade 0532610471. (Buy: [Digi-key](http://www.digikey.com/product-detail/en/0532610471/WM7622CT-ND/699109)).
+
+The UART cable can be built by hand using the following materials:
+* Molex PicoBlade 050079-8000 26-28AWG or 50058-8000 28-32AWG crimp sockets. (Buy: [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/0500798000/WM1142CT-ND/467835) [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/50058-8000/WM1775CT-ND/242897))
+* Molex PicoBlade 0510210400 housing (Buy: [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/0510210400/WM1722-ND/242844))
+* Molex PicoBlade 0638190300 crimp tool (Buy: [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/0638190300/WM9984-ND/2193029)) (Warning: if you don't want to be very frustrated and destroy a lot of crimps skip trying to use cheaper options that claim to be compatible with the PicoBlade crimps, they are not.)
+* 26-32AWG wire of your choosing and whatever termination you need on the other side of the cable.
+
+The UART cable can also be built with pre crimped wires:
+* [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/06-66-0012/WM2319-ND/2405453) red 150mm pre crimped cable
+* [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/06-66-0013/WM2320-ND/2405456) red 300mm pre crimped cable
+* [1BitSquared](https://1bitsquared.com/products/picoblade-wire-kit) pre crimped cable assortment
+
+There are also pre made UART cables:
+* [1BitSquared](https://1bitsquared.com/products/black-magic-01in-pin-header-serial-cable) UART to 0.1" pin header pigtail cable.
+* [1BitSquared](https://1bitsquared.com/collections/accessories/products/serial-interface-cable) UART to [Paparazzi UAV](http://paparazziuav.org) autopilot cable.
 
 ### Are binary firmware images available for download?
 
