@@ -83,9 +83,22 @@ Automatically built firmware images for the official hardware are [here](http://
 
 The peripheral registers are not included in the memory map provided to GDB.
 It is suggested that you add the command `set mem inaccessible-by-default off` to
-your '.gdbinit' file.  That will allow you to access addresses outside of
+your `.gdbinit` file.  That will allow you to access addresses outside of
 the memory map.  It will treat anything outside of the memory map as
 RAM.
+
+### How do I prevent memory corruption when writing to flash on an LPC MCU?
+
+The first 512 bytes of the address space are mapped to boot ROM by default. Once you write the `SYSMEMREMAP` register (address `0x40048000`) to have a value of 2, those 512 bytes are mapped to flash and all sections will match. The LPC bootloader automatically does this upon detecting valid user code, but the bootloader cannot run while you are holding the chip in reset with a debugger. See section 3.5.1 of the manual. In gdb, you can `set {int}0x40048000 = 2` to achieve the same result.
+
+You can add the following to your `.gdbinit` to set the bit on startup.
+
+```
+set mem inaccessible-by-default off
+set {int}0x40048000 = 2
+```
+
+This solution is known to work on the LPC8xx/LPC11xx families of chips. If you are using something different refer to the reference manual and look for `SYSMEMREMAP` register. If the address differs please add it to this FAQ item or let us know in the gitter channel or mailing list. For the discussion of this problem refer to issue [#99](//github.com/blacksphere/blackmagic/issues/99).
 
 ### It's annoying to look up an always-changing device name on Linux.
 
