@@ -3,6 +3,8 @@
 [![Donate](https://img.shields.io/badge/paypal-donate-blue.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=N84QYNAM2JJQG)
 [![Kickstarter](https://img.shields.io/badge/kickstarter-back%20us-14e16e.svg)](https://www.kickstarter.com/projects/esden/1bitsy-and-black-magic-probe-demystifying-arm-prog)
 
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-top-clean2.jpg" width="50%"></p>
+
 The Black Magic Probe is a modern, in-application debugging tool for embedded microprocessors. It allows you see what is going on 'inside' an application running on an embedded microprocessor while it executes. It is able to control and examine the state of the target microprocessor using a JTAG or Serial Wire Debugging (SWD) port and on-chip debug logic provided by the microprocessor. The probe connects to a host computer using a standard USB interface. The user is able to control exactly what happens using the GNU source level debugging software, GDB.
 
 ## Features:
@@ -24,6 +26,12 @@ The Black Magic Probe is a modern, in-application debugging tool for embedded mi
 * Set up to 6 hardware assisted breakpoints.
 * Set up to 4 hardware assisted read, write or access watchpoints.
 * Set unlimited software breakpoints when executing your application from RAM.
+
+## Supported Targets:
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm_ARM_Cortex-M_targets.png" width="50%"><br/><img src="https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm_ARM_Cortex-A_alpha_targets.png" width="50%">
+</p>
+
 
 ## Getting Hardware:
 The Black Magic Probe firmware supports a large selection of host hardware. You can find an in depth description of supported [[Debugger-Hardware]] on its own wiki page. There is also "native" hardware which you can buy from a few vendors, and it was specifically designed with Black Magic Probe in mind.
