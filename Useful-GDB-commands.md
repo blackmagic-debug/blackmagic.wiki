@@ -25,6 +25,13 @@ target extended-remote COM3
 target extended-remote \\.\COM10
 ```
 
+### List available Black Magic Probe commands
+```
+monitor help
+```
+
+The list of available commands is context sensitive. After connecting to certain targets the list of available commands changes. For example STM32 targets provide `monitor erase_mass` that is not available until you scan for available targets and find the STM32 target.
+
 ### Finding connected targets
 ```
 monitor jtag_scan
