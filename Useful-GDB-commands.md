@@ -27,7 +27,17 @@ target extended-remote \\.\COM10
 
 ### List available Black Magic Probe commands
 ```
-monitor help
+(gdb) monitor help
+General commands:
+	version -- Display firmware version info
+	help -- Display help for monitor commands
+	jtag_scan -- Scan JTAG chain for devices
+	swdp_scan -- Scan SW-DP for devices
+	targets -- Display list of available targets
+	morse -- Display morse error message
+	connect_srst -- Configure connect under SRST: (enable|disable)
+	hard_srst -- Force a pulse on the hard SRST line - disconnects target
+	debug_bmp -- Output BMP "debug" strings to the second vcom: (enable|disable)
 ```
 
 The list of available commands is context sensitive. After connecting to certain targets the list of available commands changes. For example STM32 targets provide `monitor erase_mass` that is not available until you scan for available targets and find the STM32 target.
