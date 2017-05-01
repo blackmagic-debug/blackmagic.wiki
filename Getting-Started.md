@@ -26,9 +26,9 @@ On Windows, when you first connect, the Black Magic Probe should be detected as 
 
 __Note:__ For older Windows versions (Windows 7 and older), you will be prompted to install a driver.  You can download the driver [here](http://www.blacksphere.co.nz/downloads/driver.w32.zip). 
 
-__Note:__ If you are on Windows 10 and want to upgrade the firmware to the probe itself, you can install the [libusbK](http://zadig.akeo.ie/) driver. This will give you access to the DFU interface of the Black Magic Probe and allow you to use dfu-util to upgrade the Black Magic Probe firmware. (You do not need to install this driver if you only plan to use the Black Magic Probe and do not need/want to upgrade the firmware.)
+__Note:__ If you are on Windows 10 and want to upgrade the firmware to the probe itself, you can install the [libusbK](http://zadig.akeo.ie/) driver. This will give you access to the DFU interface of the Black Magic Probe and allow you to use dfu-util to upgrade the Black Magic Probe firmware. (You do not need to install this driver if you only plan to use the Black Magic Probe and do not need/want to upgrade the firmware.) Also, Windows 10 displays the BMP probe ports using the generic title, "USB Serial Device", as seen below:
 
-
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/device_manager_w10.png)
 
 ### Connecting to the software
 To use the Black Magic Probe, you will need an ARM cross toolchain for developing and debugging embedded ARM Cortex applications on your computer.  The [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded) toolchain is recommended.  The toolchain will include the GNU Debugger, GDB, for debugging ARM applications.
