@@ -34,7 +34,8 @@ The official Black Magic Probe hardware is available from these distributors in 
  * USA: [Tag-Connect](http://www.tag-connect.com/BSD)
 
 ### Are the schematics available in PDF?
- * [Black Magic Probe Mini v2](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_0f_schematic.pdf)
+ * [Black Magic Probe Mini v2.1](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_1c_schematic.pdf)
+ * [Black Magic Probe Mini v2.0](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_0f_schematic.pdf)
  * [Black Magic Probe Mini](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic_mini.pdf)
  * [Original Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic-1.0.pdf)
 
