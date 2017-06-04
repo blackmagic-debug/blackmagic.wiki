@@ -123,7 +123,7 @@ You can use stty and netcat.  On the machine with the probe connected, make a li
 
 In gdb on the remote machine, connect with `target extended-remote hostname:2000` where `hostname` is the name or IP address of the machine running the probe.
 
-### Is it normal that my Black Magic Probe is warming up noticabley?
+### Is it normal that my Black Magic Probe is warming up noticeably?
 
 Yes, under normal operations the Black Magic Probe V2.1 is drawing 30-60mA. When using the `tpwr` functionality to supply power to a target like the 1Bitsy it can draw up to 120mA resulting in 0.6W of dissipated heat. The voltage regulator can heat up to 75°C under normal operations, it is rated for up to 125°C.
 
