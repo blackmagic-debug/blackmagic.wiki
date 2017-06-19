@@ -6,21 +6,6 @@ Black Magic Probe firmware can be compiled for many different target platforms. 
 
 The following is a list of official hardware supported by the Native target that is the default compilation target of Black Magic Probe firmware.  All revisions of the native hardware work with the same firmware binary.
 
-## Black Magic Probe Mini V2.0 (BMPM2)
-
-![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-top.jpg)
-![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-bottom.jpg)
-
-**Status** Legacy (not in production)
-
-**Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
-
-Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
-
-* Adds TXS0108 level shifter for wider range of targets. This will add support for low voltage targets that run on 1.8V.
-* Uses two MOSFET to prevent powering the BMPM in reverse through the MOSFET body diodes.
-* Uses USB Micro connector as it is by now more wide spread than USB Mini.
-
 ## Black Magic Probe Mini V2.1 (BMP21)
 
 TODO: Add photos
@@ -35,6 +20,21 @@ Same form factor as the predecessor BMPM2. Following is a list of main differenc
 * Dedicated reset line drive MOSFET circuitry with 10k pull-up ensuring good open-drain RST line drive with monitoring.
 * Exposed the BMP side SWD lines on dedicated pads, allowing for easier programming and debugging of the probe firmware. It is much easier now to program and debug the BMP firmware using a second BMP. The pinout is compatible with the [SWD adapter by 1Bitsquared](https://1bitsquared.com/collections/accessories/products/jtag-swd-adapter).
 * Increased LED distance from each other for better visual separation.
+
+## Black Magic Probe Mini V2.0 (BMPM2)
+
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-top.jpg)
+![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-bottom.jpg)
+
+**Status** Legacy (not in production)
+
+**Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
+
+Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
+
+* Adds TXS0108 level shifter for wider range of targets. This will add support for low voltage targets that run on 1.8V.
+* Uses two MOSFET to prevent powering the BMPM in reverse through the MOSFET body diodes.
+* Uses USB Micro connector as it is by now more wide spread than USB Mini.
 
 ## Black Magic Probe Mini V1.0 (BMPM1)
 
