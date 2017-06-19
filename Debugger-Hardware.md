@@ -11,15 +11,30 @@ The following is a list of official hardware supported by the Native target that
 ![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-top.jpg)
 ![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-bottom.jpg)
 
-**Status** Active
+**Status** Legacy (not in production)
 
-**Source** [[1BitSquared US|http://1bitsquared.com/products/black-magic-probe]]
+**Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
 
 Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
 
 * Adds TXS0108 level shifter for wider range of targets. This will add support for low voltage targets that run on 1.8V.
 * Uses two MOSFET to prevent powering the BMPM in reverse through the MOSFET body diodes.
 * Uses USB Micro connector as it is by now more wide spread than USB Mini.
+
+## Black Magic Probe Mini V2.1 (BMP21)
+
+TODO: Add photos
+
+**Status** Active
+
+**Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
+
+Same form factor as the predecessor BMPM2. Following is a list of main differences to the predecessor relevant to an end user.
+
+* Replaces the TXS0108 bidirectional level shifter with dual supply 74LVC2T45 bus transceivers. This improves the line drive strength and expands the target voltage range to 1.8V-5V (previous design was limited to 1.8V-3.3V)
+* Dedicated reset line drive MOSFET circuitry with 10k pull-up ensuring good open-drain RST line drive with monitoring.
+* Exposed the BMP side SWD lines on dedicated pads, allowing for easier programming and debugging of the probe firmware. It is much easier now to program and debug the BMP firmware using a second BMP. The pinout is compatible with the [SWD adapter by 1Bitsquared](https://1bitsquared.com/collections/accessories/products/jtag-swd-adapter).
+* Increased LED distance from each other for better visual separation.
 
 ## Black Magic Probe Mini V1.0 (BMPM1)
 
