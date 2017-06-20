@@ -13,7 +13,8 @@
 * [Contributing](https://github.com/blacksphere/blackmagic/wiki/Contributing)
 * [Hacking](https://github.com/blacksphere/blackmagic/wiki/Hacking)
 * [Adding target drivers](https://github.com/blacksphere/blackmagic/wiki/Adding-target-drivers)
-  * [Cortex M Target drivers](https://github.com/blacksphere/blackmagic/wiki/Tips-for-Cortex-M-Target-Implementors)
+  * [Cortex-M Target drivers](https://github.com/blacksphere/blackmagic/wiki/Tips-for-Cortex-M-Target-Implementors)
+  * [Cortex-A Target drivers](https://github.com/blacksphere/blackmagic/wiki/Cortex-A-Drivers)
 
 **More**
 * [Related Projects](https://github.com/blacksphere/blackmagic/wiki/Related-Projects)
