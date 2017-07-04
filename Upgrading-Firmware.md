@@ -10,7 +10,7 @@ Plug in the Black Magic Probe into your computer and run the following command:
 ```
 sudo dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin
 ```
-You will need to install `dfu-util` package. On MacOS you can use homebrew, macports or fink depending on your preferred package manager.
+You will need to install [`dfu-util`](http://dfu-util.sourceforge.net/) package. On MacOS you can use homebrew, macports or fink depending on your preferred package manager.
 
 If this does not manage to switch your BMP into bootloader mode you can also plug in your BMP while holding down the button. This will force the BMP to stay in the bootloader on power up.
 
