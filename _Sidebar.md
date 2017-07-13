@@ -8,6 +8,7 @@
 **Usage**
 * [Useful GDB Commands](https://github.com/blacksphere/blackmagic/wiki/Useful-GDB-commands)
 * [Semihosting](https://github.com/blacksphere/blackmagic/wiki/Semihosting---Host-IO-Support)
+* [Serial Wire Debug TRACESWO](https://github.com/blacksphere/blackmagic/wiki/Serial-Wire-Debug-TRACESWO-support)
 
 **Hacking**
 * [Contributing](https://github.com/blacksphere/blackmagic/wiki/Contributing)
