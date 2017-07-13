@@ -11,7 +11,7 @@ The Black Magic Probe is a modern, in-application debugging tool for embedded mi
 * Targets ARM Cortex-M and Cortex-A based microcontrollers.
 * Connects to the target processor using the JTAG or Serial Wire Debug (SWD) interface.
 * Provides full debugging functionality, including: watchpoints, flash memory breakpoints, memory and register examination, flash memory programming, etc.
-* [[Semihosting / Host IO support]]
+* [[Semihosting / Host IO support]] as well as [[Serial Wire Debug TRACESWO support]].
 * Interface to the host computer is a standard USB CDC ACM device (virtual serial port), which does not require special drivers on Linux or OS X.
 * Implements the GDB extended remote debugging protocol for seamless integration with the GNU debugger and other GNU development tools.
 * Implements USB DFU class for easy firmware upgrade as updates become available.
