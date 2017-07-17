@@ -14,7 +14,7 @@ A typical target driver will be updates to these three files and your new `./src
 
 There are two components to setting up the environment, one is compiling the code which should probably use the [GCC ARM Embedded][lpad] toolchain that is available on launchpad.net.
 
-To enable debugging code in the BMP, you should set the environment variable `DEBUG_ENABLE` prior to making the sources. You can do that in a couple of ways, either on the command line with syntax like `bash$ DEBUG_ENABLE=1 make` or in the shell environment with `bash$ export DEBUG_ENABLE=1` I found the latter to be more useful.
+To enable debugging code in the BMP, you should set the environment variable `ENABLE_DEBUG` prior to making the sources. You can do that in a couple of ways, either on the command line with syntax like `bash$ ENABLE_DEBUG=1 make` or in the shell environment with `bash$ export ENABLE_DEBUG=1` I found the latter to be more useful.
 
 Once you have a DEBUG enabled build you can connect to the BMP's non-GDB serial port for debug messages. They will appear if, in your gdb session, you issue the command `mon debug_bmp enable`. Alternatively, the serial port connector has the SWD pins for the BMP's processor! So you can debug a new BMP target with a second BMP as the first BMP's debugger. When debugging with another BMP device the debug messages who up in the second BMP devices gdb session as it uses semi-hosting to direct them out.
 
