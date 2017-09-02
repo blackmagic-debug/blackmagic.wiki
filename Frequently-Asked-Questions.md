@@ -77,7 +77,7 @@ There are also pre made UART cables:
 
 ### Are binary firmware images available for download?
 
-Automatically built firmware images for the official hardware are [here](http://blacksphere.co.nz/builds/).
+Automatically built firmware images for the official hardware are [here](https://github.com/blacksphere/blackmagic/releases).
 
 ### How can I access memory mapped I/O from GDB?
 
