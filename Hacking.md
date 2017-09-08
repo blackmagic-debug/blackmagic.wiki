@@ -50,3 +50,17 @@ Compile the application with the command:
 make PROBE_HOST=libftdi
 ```
 Running the application `blackmagic -c <cable>` will start a GDB server on TCP port 2000. `<cable>` is a string identifier for your particular FTDI JTAG cable.  See [src/platforms/libftdi/platform.c](https://github.com/blacksphere/blackmagic/blob/master/src/platforms/libftdi/platform.c#L44) for valid options.
+
+### Enabling DEBUG() messages
+First compile with debug enabled:
+```
+make DEBUG_ENABLE=1
+```
+Then enable debug messages in gdb with the new command
+```
+monitor debug_bmp enable
+```
+And the debug messages appear on the debug UART. On a BMP the USB UART device is used.
+```
+screen /dev/ttyACM2 115200
+```
