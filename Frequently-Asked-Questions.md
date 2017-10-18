@@ -26,7 +26,7 @@ There is experimental support for Cortex-A (ARMv7-A architecture).  This is bein
 
 The official Black Magic Probe hardware is available from these distributors in alphabetical order:
  * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe) Black Magic Probe V2.1
- * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
+ * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe) Black Magic Probe V1.0
  * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Black Magic Probe V2.1
  * USA: [1BitSquared US Tindie](https://www.tindie.com/stores/1bitsquared/) Black Magic Probe V2.1
  * USA: [Hackerwarehouse](http://hackerwarehouse.com/product/black-magic-probe-v2/) Black Magic Probe V2.1
