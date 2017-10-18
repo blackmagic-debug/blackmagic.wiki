@@ -30,7 +30,7 @@ The official Black Magic Probe hardware is available from these distributors in 
  * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Black Magic Probe V2
  * USA: [1BitSquared US Tindie](https://www.tindie.com/stores/1bitsquared/) Black Magic Probe V2
  * USA: [Hackerwarehouse](http://hackerwarehouse.com/product/black-magic-probe-v2/) Black Magic Probe V2
- * USA: [Tag-Connect](http://www.tag-connect.com/BSD)
+ * USA: [OSHPark](https://store.oshpark.com/products/black-magic-probe-v2-1)
 
 ### Are the schematics available in PDF?
  * [Black Magic Probe Mini v2.1](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_1c_schematic.pdf)
