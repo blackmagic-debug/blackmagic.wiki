@@ -25,12 +25,12 @@ There is experimental support for Cortex-A (ARMv7-A architecture).  This is bein
 ### Where can I get the hardware?
 
 The official Black Magic Probe hardware is available from these distributors in alphabetical order:
- * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe) Black Magic Probe V2
+ * DE: [1BitSquared Germany](http://1bitsquared.de/products/black-magic-probe) Black Magic Probe V2.1
  * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe)
- * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Black Magic Probe V2
- * USA: [1BitSquared US Tindie](https://www.tindie.com/stores/1bitsquared/) Black Magic Probe V2
- * USA: [Hackerwarehouse](http://hackerwarehouse.com/product/black-magic-probe-v2/) Black Magic Probe V2
- * USA: [OSHPark](https://store.oshpark.com/products/black-magic-probe-v2-1)
+ * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Black Magic Probe V2.1
+ * USA: [1BitSquared US Tindie](https://www.tindie.com/stores/1bitsquared/) Black Magic Probe V2.1
+ * USA: [Hackerwarehouse](http://hackerwarehouse.com/product/black-magic-probe-v2/) Black Magic Probe V2.1
+ * USA: [OSHPark](https://store.oshpark.com/products/black-magic-probe-v2-1) Black Magic Probe V2.1
 
 ### Are the schematics available in PDF?
  * [Black Magic Probe Mini v2.1](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_1c_schematic.pdf)
