@@ -73,7 +73,7 @@ Some targets can lose debugger state and detach if you assert system reset. This
 
 Another situation that can arise is that asserting reset causes other things to happen on the chip that will prevent it from continuing. The Atmel SAM series tends to have this sort of problem. If your platform needs some extra help to get completely out of reset you can define a function that will do that work and put a pointer to it in the field `extended_reset`. If this field is non-NULL, the Cortex M platform driver will call it after it has issued a SYSRESETREQ and before it starts polling the target to see if it has released from reset.
 
-##Getting from Zero to Sixty
+## Getting from Zero to Sixty
 
 When you start this process you will have a data sheet, a fresh build the BMP firmware, and a lot of questions. Bring up strategy for a new target works well if you proceed in the following way;
 
@@ -82,7 +82,7 @@ When you start this process you will have a data sheet, a fresh build the BMP fi
   3. **Verify you can start and interrupt a running program.** -- At this point it is quite useful to have a minimal "blinker" program that will toggle and LED or GPIO pin that you can monitor on an oscilloscope ready to run. Load this program with the working flash functions and tell gdb to run it. It should start and the GPIO should begin toggling, then use ^C to interrupt and verify the program stops and gdb gives you the source line where the code was interrupted.
   4. **Verify you can set a breakpoint and single step.** -- If you have a runnable "Blinky" program then you can set a breakpoint on the `main` function. Run the program and confirm that it stops when it hits the break point. Use the `step` command to single step forward and then the `cont` command to resume execution.
 
-##Summary
+## Summary
 
 Implementation of a new Cortex M target driver requires that you write code that can positively identify that your target is being talked to,  erase and program your target's FLASH memory, manage resets so that the debugger can function across system resets, and any special commands that might be needed for target specific features. You can debug the development through either `printf` like features of the DEBUG statements or by using another BMP to run gdb on the firmware in the first one. Using a simple "blinky" type program and some recognizable data structures you can verify the basic functions of gdb with respect to your target.
 
