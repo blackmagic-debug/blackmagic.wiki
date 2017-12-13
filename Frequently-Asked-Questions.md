@@ -75,7 +75,7 @@ There are also pre made UART cables:
 * [1BitSquared](https://1bitsquared.com/products/black-magic-01in-pin-header-serial-cable) UART to 0.1" pin header pigtail cable.
 * [1BitSquared](https://1bitsquared.com/collections/accessories/products/serial-interface-cable) UART to [Paparazzi UAV](http://paparazziuav.org) autopilot cable.
 
-### Where can I find different JTAG/SWD connectors?
+### Where can I find different JTAG/SWD connectors? (Adapters & Cables)
 
 Many vendors provide adapters allowing easy connection between different JTAG/SWD and UART interfaces. For example [1BitSquared](https://1bitsquared.com/collections/embedded-hardware) offers a wide range of different adapters and cables. There is also a collection of adapter designs that you can find on the [1BitSquared GitHub Page](https://github.com/1bitsquared/1b2-adapter-collection) that you can use as basis for your custom adapter. If there is an adapter missing for your specific application it is usually quite easy to put one together using [KiCad](http://kicad-pcb.org/) and order the needed board from [OSHPark](https://oshpark.com/).
 
