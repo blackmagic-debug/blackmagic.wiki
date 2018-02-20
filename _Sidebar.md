@@ -10,6 +10,7 @@
 * [GDB/Flash Automation](https://github.com/blacksphere/blackmagic/wiki/GDB-Automation)
 * [Semihosting](https://github.com/blacksphere/blackmagic/wiki/Semihosting---Host-IO-Support)
 * [TRACESWO support](https://github.com/blacksphere/blackmagic/wiki/Serial-Wire-Debug-TRACESWO-support)
+* [Using PlatformIO](https://github.com/blacksphere/blackmagic/wiki/Using-PlatformIO)
 
 **Hacking**
 * [Contributing](https://github.com/blacksphere/blackmagic/wiki/Contributing)
