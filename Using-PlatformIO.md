@@ -7,7 +7,7 @@
 # Contents
 - [PIO Unified Debugger](#pio-unified-debugger)
 - [Quick Start](#quick-start)
-- [Debugging from CLI](debugging-from-cli)
+- [Debugging from CLI](#debugging-from-cli)
 - [Advanced configuration](#advanced-configuration)  
 - [Issues and support](#issues-and-support)   
 
