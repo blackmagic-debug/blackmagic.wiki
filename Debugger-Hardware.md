@@ -14,6 +14,8 @@ TODO: Add photos
 
 **Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
 
+**Schematic** [bmpm_v2_1c_schematic.pdf](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_1c_schematic.pdf)
+
 Same form factor as the predecessor BMPM2. Following is a list of main differences to the predecessor relevant to an end user.
 
 * Replaces the TXS0108 bidirectional level shifter with dual supply 74LVC2T45 bus transceivers. This improves the line drive strength and expands the target voltage range to 1.8V-5V (previous design was limited to 1.8V-3.3V)
@@ -30,6 +32,8 @@ Same form factor as the predecessor BMPM2. Following is a list of main differenc
 
 **Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
 
+**Schematic** [bmpm_v2_0f_schematic.pdf](https://github.com/blacksphere/blackmagic/wiki/files/bmpm_v2_0f_schematic.pdf)
+
 Same form factor as the predecessor BMPM1. Following is a list of main differences to the predecessor.
 
 * Adds TXS0108 level shifter for wider range of targets. This will add support for low voltage targets that run on 1.8V.
@@ -45,6 +49,8 @@ Same form factor as the predecessor BMPM1. Following is a list of main differenc
 
 **Source** [[Vendors|Frequently-Asked-Questions#where-can-i-get-the-hardware]]
 
+**Schematic** [blackmagic_mini.pdf](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic_mini.pdf)
+
 Small version of the Black Magic Probe also known as BMPM1. The form factor was inspired by the Floss JTAG FTDI based adapter. The board offers an ARM Cortex 0.05" 10Pin connector on the top of the board and a Molex Picoblade 4Pin UART serial connector on the back of the board.
 
 The board has a MOSFET to switch 3.3V power supply to the target in place of the jumper on the original Black Magic Probe.
@@ -56,6 +62,8 @@ This board does not buffer the JTAG or serial pins in any way, they are connecte
 ![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmp1-top.jpg)
 
 **Status** Legacy (not in production)
+
+**Schematic** [blackmagic-1.0.pdf](https://github.com/blacksphere/blackmagic/wiki/files/blackmagic-1.0.pdf)
 
 The original first hardware. Offers a legacy ARM JTAG 0.1" 20Pin connector. Some of the pins of the 20Pin connector carry TX and RX of a serial interface. This makes the connector not 100% compatible to a default 20Pin JTAG connector.
 
