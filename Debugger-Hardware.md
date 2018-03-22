@@ -23,6 +23,10 @@ Same form factor as the predecessor BMPM2. Following is a list of main differenc
 * Exposed the BMP side SWD lines on dedicated pads, allowing for easier programming and debugging of the probe firmware. It is much easier now to program and debug the BMP firmware using a second BMP. The pinout is compatible with the [SWD adapter by 1Bitsquared](https://1bitsquared.com/collections/accessories/products/jtag-swd-adapter).
 * Increased LED distance from each other for better visual separation.
 
+**3D Printed Cases**
+* Michael McAvoy's Black Magic Probe Case - With Fins: [Thingverse](https://www.thingiverse.com/thing:2387688), [Shapeways](https://www.shapeways.com/product/ZCZRTYJJ9/case-black-magic-probe-with-fins) 
+* Michael McAvoy's Black Magic Probe Case - Flat: [Thingverse](https://www.thingiverse.com/thing:2401662), [Shapeways](https://www.shapeways.com/product/JG6NTERVG/case-black-magic-probe-flat)
+
 ## Black Magic Probe Mini V2.0 (BMPM2)
 
 ![](https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/bmpm2-black-final-top.jpg)
