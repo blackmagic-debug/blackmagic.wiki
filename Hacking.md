@@ -39,6 +39,9 @@ Some of these designs are in the [hardware repo](https://github.com/blacksphere/
 
 There have also been efforts to port the firmware to other hardware platforms, most notably the ST-Link and discovery boards, as these are very cheap and common.  See [this tutorial](http://embdev.net/articles/STM_Discovery_as_Black_Magic_Probe).
 
+### Building on Windows
+Sid Price wrote a detailed step by step guide describing [how to set up CygWin and compile the Black Magic Probe firmware](http://www.sidprice.com/2018/05/23/cortex-m-debugging-probe/).
+
 ###  Compiling as a PC application using FT2232 hardware 
 The Black Magic application can also be compiled as a native PC application
 which will use an FT2232 device to implement the physical JTAG interface.
