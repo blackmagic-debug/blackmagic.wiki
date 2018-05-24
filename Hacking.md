@@ -46,7 +46,7 @@ Sid Price wrote a detailed step by step guide describing [how to set up CygWin a
 The Black Magic application can also be compiled as a native PC application
 which will use an FT2232 device to implement the physical JTAG interface.
 This is not the intended mode of operation, but is useful for debugging,
-experimentation, and if you don't have the actual hardware.
+experimentation, and if you don't have the actual hardware. Pending patches (May 2018) bring programming speed for MPSSE FTDI devices to similar speed as the original BMP.
 
 Compile the application with the command:
 ```
