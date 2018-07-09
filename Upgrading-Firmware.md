@@ -25,6 +25,8 @@ dfu-util.exe -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin
 
 You will need to download the Windows release of [`dfu-util`](http://dfu-util.sourceforge.net/) package.
 
+You may need use [Zadig](https://zadig.akeo.ie/) to install the WinUSB driver.
+
 ## Upgrade.exe
 You can use the Upgrade.exe program.
 
