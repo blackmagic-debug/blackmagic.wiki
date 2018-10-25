@@ -4,11 +4,15 @@ If you have one of the native hardware Black Magic Probes the process of upgradi
 # Linux / MacOS
 ## DFU-Util
 
-Download or compile a Black Magic Probe (BMP) firmware.
+Download or compile a Black Magic Probe (BMP) firmware. Regarding firmware selection:
+* As of this writing, the latest stable release is 1.6.1, check [this page](https://github.com/blacksphere/blackmagic/releases) for updates.
+* The 1.6.1 release is quite old and does not support all targets. It also has subtle issues that can be confusing, e.g. on certain ARM chips if you modify data in memory while execution is stopped and then continue execution, the old data will be effective, since the necessary commands to flush the cache are not in the 1.6.1 stable release.
+* Use the daily build at [this link](http://builds.blacksphere.co.nz/blackmagic/blackmagic-native.bin), which is current at the time of writing. To check if it is still current, download the file `blackmagic-native.bin` and run the command `strings blackmagic-native.bin |grep "Black Magic Probe (Firmware"` on it to see the corresponding git commit hash.
+* If you use the daily build, expect that there could be issues, and please report any issues [here](https://github.com/blacksphere/blackmagic/issues) so that they can be fixed.
 
 Plug in the Black Magic Probe into your computer and run the following command:
 ```
-sudo dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin
+sudo dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic-native.bin
 ```
 You will need to install [`dfu-util`](http://dfu-util.sourceforge.net/) package. On MacOS you can use homebrew, macports or fink depending on your preferred package manager. You will need version 0.8.0 or greater to support the dfuse commands.
 
