@@ -83,5 +83,6 @@ The process produces executable binary **blackmagic_upgrade**
 
 Upgrade procedure:
 * Build the firmware according your needs
+* **Important** Build the upgrade tool after the firmware built. Upgrade tool includes the firmware statically!!!
 * **Optionally** Reboot device holding the button (Valid at least for BMP 2.1). Running LED indication on the device is the sign of the upgrade mode. **blackmagic_upgrade** knows to reset the target
 * Run **blackmagic_upgrade** with privileges (`sudo ./blackmagic_upgrade` in Linux based systems or from administrative shell in Windows)
