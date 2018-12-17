@@ -67,3 +67,21 @@ The debug messages appear on the debug UART. On a BMP the USB UART device is use
 ```
 screen /dev/ttyACM2 115200
 ```
+### Updating firmware
+There is an update tool in **upgrade** subfolder. Build it with the default make file residing there.
+```
+$ cd upgrade
+$ make
+gcc    -c -o bindata.o bindata.S
+gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields   -c -o dfu.o dfu.c
+gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields   -c -o stm32mem.o stm32mem.c
+gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields   -c -o main.o main.c
+gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields -o blackmagic_upgrade bindata.o dfu.o stm32mem.o main.o -lusb
+
+```
+The process produces executable binary **blackmagic_upgrade**
+
+Upgrade procedure:
+* Build the firmware according your needs
+* Reboot device holding the button (Valid at least for BMP 2.1). Running LED indication on the device is the sign of the upgrade mode
+* Run **blackmagic_upgrade** with privileges (`sudo ./blackmagic_upgrade` in Linux based systems or from administrative shell in Windows)
