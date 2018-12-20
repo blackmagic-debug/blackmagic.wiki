@@ -36,3 +36,6 @@ You can use the Upgrade.exe program.
 
 TODO???
 
+## Built-in Upgrade tool
+Instructions for Linux in [hacking section](https://github.com/blacksphere/blackmagic/wiki/Hacking#updating-firmware)
+
