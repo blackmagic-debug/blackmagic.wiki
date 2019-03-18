@@ -151,3 +151,7 @@ Because it is a 64Bit chip. We are working on adding 64bit support but it is not
 ### Why is Beagle Bone Black not supported?
 
 Because Texas Instruments.... but we are working on it. :) If you want to help with that contact us on [Gitter](https://gitter.im/blacksphere/blackmagic).  See [issue #166](https://github.com/blacksphere/blackmagic/issues/166) for details.
+
+### How do I upgrade to a more recent version?
+
+Use "scripts/stm32_mem.py src/blackmagic.bin". Be sure to compile for your platform! Stm32_mem.py is (still) a python2 script. Even when used with some bad firmware, stm32_mem.py will not touch the bootloader. So re-flashing the right firmware will still be possible afterwards. Eventually force bootloader entry with the procedure for your platform when some wrong firmware behaves strange. For those using stlink on boards/platforms with an STM32F103x8, stm32mem tries to write above 64 kiB. All writes are verified.
