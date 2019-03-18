@@ -138,7 +138,7 @@ There are a few advantages of the Black Magic Probe. BMP is open-source, meaning
 
 ### Why is XXX not supported?
 
-In most cases because they use different specifications of JTAG debug ports. We currently only support ADIv5 devices.
+If the device is not a ADIv5 device, because we currently only support ADIv5 devices. If it is a ADIv5 device, because nobody contributed the needed procedures yet. Look on [Github](https://github.com/blacksphere/blackmagic/pulls) if there is eventually a pending pull request for your target. Report success/failure in that PR to en/discourage merge of the pull. 
 
 ### Why is Raspberry Pi 1 not supported?
 
