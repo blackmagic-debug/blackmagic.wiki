@@ -68,21 +68,10 @@ The debug messages appear on the debug UART. On a BMP the USB UART device is use
 screen /dev/ttyACM2 115200
 ```
 ### Updating firmware
-There is an update tool in **upgrade** subfolder. Build it with the default make file residing there.
+The tool in **upgrade** subfolder are deprecated
 ```
-$ cd upgrade
-$ make
-gcc    -c -o bindata.o bindata.S
-gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields   -c -o dfu.o dfu.c
-gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields   -c -o stm32mem.o stm32mem.c
-gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields   -c -o main.o main.c
-gcc -Wall -Wextra -std=gnu99 -O0 -g -MD -mno-ms-bitfields -o blackmagic_upgrade bindata.o dfu.o stm32mem.o main.o -lusb
-
-```
-The process produces executable binary **blackmagic_upgrade**
+Use scripts/stm32mem.py, a python (still 2) application
 
 Upgrade procedure:
 * Build the firmware according your needs
-* **Important** Build the upgrade tool after the firmware built. Upgrade tool includes the firmware statically!!!
-* **Optionally** Reboot device holding the button (Valid at least for BMP 2.1). Running LED indication on the device is the sign of the upgrade mode. **blackmagic_upgrade** knows to reset the target
-* Run **blackmagic_upgrade** with privileges (`sudo ./blackmagic_upgrade` in Linux based systems or from administrative shell in Windows)
+* Run scripts/stm32mem.py src/blackmagic.bin
