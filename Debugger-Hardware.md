@@ -77,7 +77,7 @@ JTAG IO is buffered through a TXS0108 Texas Instruments bidirectional level shif
 
 # FTDI target
 
-It is possible to run the Black Magic Probe firmware on your PC and have it bit bang using a USB attached FTDI adapter. This is very slow but can be used for debugging and testing purposes of the Black Magic firmware.
+It is possible to run the Black Magic Probe firmware on your PC and have it bit bang using a USB attached FTDI MPSSE capable adapter. Programming speed is a little slower, but BMP development may be faster due to no firmware upload needed and the inherent debugging messages on the starting console. 
 
 # ST Link
 
