@@ -31,11 +31,6 @@ You will need to download the Windows release of [`dfu-util`](http://dfu-util.so
 
 You may need use [Zadig](https://zadig.akeo.ie/) to install the WinUSB driver. Both PID 0x6017 and 0x6018 need to be known to  [Zadig](https://zadig.akeo.ie/).
 
-## Upgrade.exe
-You can use the Upgrade.exe program.
-
-TODO???
-
 ## Built-in Upgrade tool
 Instructions for Linux in [hacking section](https://github.com/blacksphere/blackmagic/wiki/Hacking#updating-firmware)
 
