@@ -86,6 +86,10 @@ You can compile the firmware for an ST Link debugger. These are often included o
 For a generic STM32F103 board, look if the swlink platform can handle it. Swlink reuses the SWD pins.
 You can also follow [these](https://medium.com/@paramaggarwal/converting-an-stm32f103-board-to-a-black-magic-probe-c013cf2cc38c#.btn6lnwqe) instructions for a solution to not reuse the SWD pins.
 
+# ST Linkv2
+
+For a StlinkV2 with recent original ST firmware, an 
+[experimental branch](https://github.com/UweBonnes/blackmagic/tree/blackstlink) exists that provides a stlinkv2 platform and compiles a libusb executable. Compilation with gcc/mingw. Feedback on gitter or the github branch is welcome.
 # F4 Discovery
 
 You can run the Black Magic Probe firmware on the "target" processor of an ST F4 discovery board. This among others useful if you want to bootstrap your F4 Discovery board ST Link programmer without having any other means of programming it.
