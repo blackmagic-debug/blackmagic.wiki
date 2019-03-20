@@ -98,6 +98,10 @@ You can run the Black Magic Probe firmware on the "target" processor of an ST F4
 
 This target is the programmer integrated on the STM8S Discovery board.
 
+# Bluepill/Blackpill minimal development boards
+
+The swlink platform can also be used for development boards with header accessible SWD pins. Swlink firmware remaps SWD debug pins as bit-bang SWD output. Full JTAG and more infrastructure is accessible on the header rows. 
+
 # Launchpad ICDI
 
 This target is the programmer integrated on the TI Launchpad board.
