@@ -81,7 +81,7 @@ It is possible to run the Black Magic Probe firmware on your PC and have it bit 
 
 # ST Link
 
-You can compile the firmware for an ST Link debugger. These are often included on ST Discovery evaluation boards. You can replace [the ST Link firmware on your discovery board](http://esden.net/2014/12/29/black-magic-discovery/) with Black Magic Probe firmware. Usually this leads to more stable operation and easier use than the ST tools. There is are several tutorials for how to do it even if you don't have a JTAG adapter yet and no way to bootstrap. :)
+You can compile the firmware for an ST Link debugger. These are often included on ST Discovery and Nucleo evaluation boards. You can replace [the ST Link firmware on your discovery board](http://esden.net/2014/12/29/black-magic-discovery/) with Black Magic Probe firmware. Usually this leads to more stable operation and easier use than the ST tools. There are several tutorials for how to do it even if you don't have a JTAG adapter yet and no way to bootstrap. :)
 
 For a generic STM32F103 board, look if the swlink platform can handle it. Swlink reuses the SWD pins.
 You can also follow [these](https://medium.com/@paramaggarwal/converting-an-stm32f103-board-to-a-black-magic-probe-c013cf2cc38c#.btn6lnwqe) instructions for a solution to not reuse the SWD pins.
