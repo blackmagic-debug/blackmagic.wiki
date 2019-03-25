@@ -13,5 +13,6 @@ EDA tools:
 Competing projects:
 - [OpenOCD](http://openocd.org/) - Open On-Chip Debugger
 - [pyOCD](https://github.com/mbedmicro/pyOCD) - Open source python library for programming and debugging ARM Cortex-M microcontrollers using CMSIS-DAP
+- [pystlink](https://github.com/pavelrevak/pystlink) - Python tool for flashing and debugging STM32 devices using ST-LINK/V2 
 - [texane/stlink](https://github.com/texane/stlink) - STM32 Discovery Line Linux Programmer
 - [CMSIS-DAP](https://developer.mbed.org/handbook/CMSIS-DAP)
