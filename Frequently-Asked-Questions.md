@@ -63,7 +63,7 @@ The UART connector is Molex PicoBlade 0532610471. (Buy: [Digi-key](http://www.di
 The UART cable can be built by hand using the following materials:
 * Molex PicoBlade 050079-8000 26-28AWG or 50058-8000 28-32AWG crimp sockets. (Buy: [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/0500798000/WM1142CT-ND/467835) [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/50058-8000/WM1775CT-ND/242897))
 * Molex PicoBlade 0510210400 housing (Buy: [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/0510210400/WM1722-ND/242844))
-* Molex PicoBlade 0638190300 crimp tool (Buy: [Digi-key](https://www.digikey.com/product-detail/en/molex-llc/0638190300/WM9984-ND/2193029)) (Warning: if you don't want to be very frustrated and destroy a lot of crimps skip trying to use cheaper options that claim to be compatible with the PicoBlade crimps, they are not.)
+* Molex PicoBlade 0638271400 crimp tool (Buy: [Digi-key](https://www.digikey.com/product-detail/en/molex/0638271400/WM15815-ND/6577355)) (Warning: if you don't want to be very frustrated and destroy a lot of crimps skip trying to use cheaper options that claim to be compatible with the PicoBlade crimps, they are not.)
 * 26-32AWG wire of your choosing and whatever termination you need on the other side of the cable.
 
 The UART cable can also be built with pre crimped wires:
