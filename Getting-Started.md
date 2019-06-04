@@ -69,7 +69,9 @@ The command `monitor swdp_scan` may be used to use the Serial-Wire Debug Protoco
 Once attached, all the standard GDB commands may be used to start and control
 the execution of the embedded application.  [[Useful GDB Commands]] provides a quick introduction.
 
-Note: On Mac OS X use the `/dev/cu.usbmodem<somenumber>`. Don't use the tty version of this device as this one will freeze gdb when it tries to open it.
+__Note:__ On Mac OS X use the `/dev/cu.usbmodem<somenumber>`. Don't use the tty version of this device as this one will freeze gdb when it tries to open it.
+
+__Note:__ By default, VCC is not enabled on either UART or JTAG/SWD, to prevent conflicts between multiple power sources. To enable the probe as a power source, you must use the `monitor tpwr enable` gdb command. 
 
 On Windows, use the the COM port instead of `/dev/ttyACM0`.  For ports >= COM10, add the prefix `\\.\`, for example:
 ```
