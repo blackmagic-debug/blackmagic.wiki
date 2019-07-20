@@ -29,7 +29,10 @@ The official Black Magic Probe hardware is available from these distributors in 
  * NZ / AU: [Greenstage](http://shop.greenstage.co.nz/product/black-magic-debug-probe) Black Magic Probe V1.0
  * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Black Magic Probe V2.1
  * USA: [1BitSquared US Tindie](https://www.tindie.com/stores/1bitsquared/) Black Magic Probe V2.1
+ * USA: [Adafruit](https://www.adafruit.com/product/3839) Black Magic Probe V2.1
+ * USA: [DigiKey](https://www.digikey.com/short/pbc8rt) Black Magic Probe V2.1
  * USA: [Hackerwarehouse](http://hackerwarehouse.com/product/black-magic-probe-v2/) Black Magic Probe V2.1
+ * USA: [Mouser](https://www.mouser.com/ProductDetail/Adafruit/3839?qs=%252BEew9%252B0nqrC0aph2WLqjTA%3D%3D) Black Magic Probe V2.1
  * USA: [OSHPark](https://store.oshpark.com/products/black-magic-probe-v2-1) Black Magic Probe V2.1
 
 ### Are the schematics available in PDF?
