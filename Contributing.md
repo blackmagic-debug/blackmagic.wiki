@@ -1,5 +1,5 @@
 ## General
-* Join the [Gitter channel](https://gitter.im/blacksphere/blackmagic)
+* Join the [Discord channel](https://discord.gg/P7FYThy)
 * Join the [mailing list](http://sourceforge.net/p/blackmagicdebug/mailman/)
 * Edit this wiki
 * Use [Linux kernel coding style](https://www.kernel.org/doc/html/latest/process/coding-style.html)
