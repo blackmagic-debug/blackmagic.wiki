@@ -50,12 +50,15 @@ By buying the official hardware you are supporting the continued development of 
 ## Other Hardware to run the BMP debugger:
  * Stlinkv21 and V3 based boards with a PC-hosted variant of the BMP (PROBE_HOST=pc-stlinkv2)
  * Libftdi based based boards boards with a PC-Hosted variant of the BMP (PROBE_HOST=libftdi)
- * StlinkV2 based boards with BMP stlink firmware (PROBE_HOST=stlink)
+ * StlinkV2 based boards with BMP stlink firmware (PROBE_HOST=stlink ST_BOOTLOADER=1) flashed with [stlink-tool](https://github.com/jeanthom/stlink-tool.git) to unmodfied board
+ * StlinkV2 based boards with BMP stlink firmware (PROBE_HOST=stlink) with BMP own bootloader flashed to the board
  * STM8S Discovery (StlinkV1) and Bluepill board with BMP swlink firmware (PROBE_HOST=swlink)
  * F4 Discovery (STM32F407) with BMP f4discovery firmware (PROBE_HOST=f4discovery)
  * launchpad-icdi with BMP launchpad-icdi firmware (PROBE_HOST=launchpad-icdi)
  * Hydrabus(?) (PROBE_HOST=hydrabus)
  * TM4C(?) (PROBE_HOST=tm4c)
+ 
+ * blackmagic_hosted (PROBE_HOST=pc-hosted) connected to a firmware BMP dongle allows to run and develop anything beside the basic communication on the PC with debug output and debugging BMP itself on the PC
 
 ## Contact:
 * If you have questions or suggestions feel free to join us on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blacksphere/blackmagic?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
