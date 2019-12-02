@@ -88,8 +88,10 @@ You can also follow [these](https://medium.com/@paramaggarwal/converting-an-stm3
 
 # ST Linkv2
 
-For a StlinkV2 with recent original ST firmware, an 
-[experimental branch](https://github.com/UweBonnes/blackmagic/tree/blackstlink) exists that provides a stlinkv2 platform and compiles a libusb executable. Compilation with gcc/mingw. Feedback on gitter or the github branch is welcome.
+Restoring StlinkV2 BMP support with recent original ST firmware is a work in progress at the moment, according to this issue:
+
+https://github.com/blacksphere/blackmagic/issues/504#issuecomment-525399540
+
 # F4 Discovery
 
 You can run the Black Magic Probe firmware on the "target" processor of an ST F4 discovery board. This among others useful if you want to bootstrap your F4 Discovery board ST Link programmer without having any other means of programming it.
