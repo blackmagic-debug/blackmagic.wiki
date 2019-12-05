@@ -68,10 +68,10 @@ The debug messages appear on the debug UART. On a BMP the USB UART device is use
 screen /dev/ttyACM2 115200
 ```
 ### Updating firmware
-For native platform or as long as no STM32F103x8 is involved, any dfu tool is usable. BMP itself provides the upgrade utility to compile a program that when run updates the firmware in the upgrade directory and a python uploader stm32mem.py in the script directory.
+For native platform or as long as no STM32F103x8 is involved, any dfu tool is usable. BMP itself provides the upgrade utility to compile a program that when run updates the firmware in the upgrade directory and a python uploader stm32_mem.py in the script directory.
 ```
-To handle a STM32F103x8 as STM32F103xB, use scripts/stm32mem.py, a python (still 2) application
+To handle a STM32F103x8 as STM32F103xB, use scripts/stm32_mem.py, a python (still 2) application
 
-Upgrade procedure with stm32mem.py
+Upgrade procedure with stm32_mem.py
 * Build the firmware according your needs or use the daily compilation
-* Run scripts/stm32mem.py src/blackmagic.bin (or where the downloaded binary is located)
+* Run scripts/stm32_mem.py src/blackmagic.bin (or where the downloaded binary is located)
