@@ -61,5 +61,5 @@ By buying the official hardware you are supporting the continued development of 
  * blackmagic_hosted (PROBE_HOST=pc-hosted) connected to a firmware BMP dongle allows to run and develop anything beside the basic communication on the PC with debug output and debugging BMP itself on the PC
 
 ## Contact:
-* If you have questions or suggestions feel free to join us on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/blacksphere/blackmagic?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+* If you have questions or suggestions feel free to join us in our chat [![Discord](https://img.shields.io/discord/613131135903596547?logo=discord)](https://discord.gg/P7FYThy)
 * There is also a [mailinglist](http://sourceforge.net/p/blackmagicdebug/mailman/) 
