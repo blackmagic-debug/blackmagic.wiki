@@ -43,7 +43,6 @@ The official Black Magic Probe hardware is available from these distributors in 
  * USA: [1BitSquared US](http://1bitsquared.com/collections/frontpage/products/black-magic-probe) Black Magic Probe V2.1 (Newest)
  * USA: [Adafruit Industries](https://www.adafruit.com/product/3839) Black Magic Probe with JTAG Cable and Serial Cable - V2.1 (Newest)
  * USA: [Hackerwarehouse](http://hackerwarehouse.com/product/black-magic-probe-v2/) Black Magic Probe V2.1 (Newest)
- * USA: [Tag-Connect](http://www.tag-connect.com/BSD) Black Magic Probe V1.0
 
 By buying the official hardware you are supporting the continued development of the Black Magic Probe software. Thank you! :)
 
