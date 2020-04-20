@@ -124,7 +124,7 @@ You can call that batch script for example like this: `bmp_upload.bat C:\\gcc-ar
 
 # In Production Batch Programming
 
-You can use the Black Magic Probe to bulk program large amounts of devices in production. The easiest way to accomplish that is to use one of the above techniques and run them in the loop. It is also useful to have audible response when the flash process has been successful. You can add an audio file playback at the end of the GDB script and it will only be played when the flash cycle has been successful.
+You can use the Black Magic Probe to bulk program large numbers of devices in production. The easiest way to accomplish that is to use one of the above techniques and run them in the loop. It is also useful to have audible response when the flash process has been successful. You can add an audio file playback at the end of the GDB script and it will only be played when the flash cycle has been successful.
 
 Here is a onliner loop for your unix system of choice:
 
