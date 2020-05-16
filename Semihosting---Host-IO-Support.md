@@ -7,5 +7,5 @@ void initialise_monitor_handles(void);
 initialise_monitor_handles();
 ```
 
-Chapter 8 of this document describes the low level interface on the ARM side:
-http://infocenter.arm.com/help/topic/com.arm.doc.dui0471c/DUI0471C_developing_for_arm_processors.pdf
+This document describes the low level interface on the ARM side:
+[Semihosting for AArch32 and AArch64](https://static.docs.arm.com/100863/0300/semihosting.pdf)
