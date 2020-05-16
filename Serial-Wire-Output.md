@@ -10,7 +10,7 @@ To set up SWO, you need to
 * set up the viewer
 
 # Wires
-SWO needs a connection between target SWO out (the same pin as the JTAG TDO pin) and BMP SWO in (PA10 on stm32f103).
+SWO needs a connection between target SWO out and BMP SWO in (PA10 on stm32f103).
 As the SWO pin is the JTAG TDO pin, you cannot run SWO when using JTAG. SWO is compatible with SWD, not with JTAG.
 
 A setup with blue pills might look like this:
@@ -83,5 +83,5 @@ Viewers:
 ![](https://github.com/compuphase/Black-Magic-Probe-Book/raw/master/doc/bmtrace.png) 
 * [orbuculum](https://github.com/orbcode/orbuculum) (linux, command line) Advanced. Has gdb init scripts and target c source in the Support/ directory.
 * [swo_listen](https://github.com/blacksphere/blackmagic/blob/master/scripts/swolisten.c) (linux, command line)
-* [bmp_traceswo](https://github.com/nickd4/bmp_traceswo) and [bmp_traceswo](https://github.com/tristanseifert/bmp_traceswo) (linux, command line)
+* [bmp_traceswo](https://github.com/nickd4/bmp_traceswo) and [bmp_traceswo](https://github.com/tristanseifert/bmp_traceswo) (linux, command line) [detailed write-up](https://github.com/blacksphere/blackmagic/wiki/Serial-Wire-Debug-TRACESWO-support)
  
