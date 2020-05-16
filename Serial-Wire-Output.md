@@ -23,8 +23,8 @@ Registers must be set up to configure the SWO pin for output. Different processo
 You can setup SWO in viewer, debugger, or target.
 
 * [bmtrace](https://github.com/compuphase/Black-Magic-Probe-Book) configures target processor in the viewer, button *Configure target*. Supports stm32 and lpc. 
-* [orbuculum](https://github.com/orbcode/orbuculum) has  scripts to configure the target from gdb, and stm32 c source to include in your build.
-* [SerialWireOutput](https://github.com/koendv/SerialWireOutput) arduino library, does the set up in code.
+* [orbuculum](https://github.com/orbcode/orbuculum) has  scripts to configure the target in gdb, and stm32 c source to include in your build.
+* [SerialWireOutput](https://github.com/koendv/SerialWireOutput) arduino library, does stm32 set up in code.
 
 As the SWO protocol is unidirectional, if set up is done in code, the logging can be left on in production code (but anyone who connects a wire to the SWO pin can read your logging).
 
@@ -42,7 +42,7 @@ You can switch on traveswo decoding in BMP with
 monitor traceswo decode
 ```
 
-``traceswo decode`` defaults to 2250000 baud (if using async) and decoding all channels. If using async, you can specify a baud rate. Optionally you can specify which stimulus channels to decode. 
+``traceswo decode`` defaults to 2250000 baud (if using async) and decoding all channels. If using async, you can specify a baud rate. Optionally you can specify which stimulus channels to decode. Example:
 ```
 monitor traceswo 450000 decode 0 2
 ```
@@ -56,9 +56,10 @@ On linux, set up [udev-rules](https://github.com/blacksphere/blackmagic/blob/mas
 cat /dev/ttyBmpTarg
 ```
 If you have not set up udev-rules, connect to the second of the two serial ports, e.g ``cat /dev/ttyACM1``.
+If the SWO stream is not shown, check baud rate.
 
 ### Windows
-Black Magic Probe shows up in the device manager as two COM ports. On Windows , connect [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)  to the second of the two COM ports, labeled "Black Magic UART Port". 
+Black Magic Probe shows up in the device manager as two COM ports. On Windows , connect [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to the second of the two COM ports, labeled "Black Magic UART Port". 
 
 SWO decoding in the probe does not need any special utilities and works on every os. For setups that use only a single channel this may be all you need.
 
@@ -73,7 +74,7 @@ monitor traceswo
 The SWO stream is written to the usb trace port. (The usb trace port does not show up in /dev). If using async protocol, you can specify a baud rate: ``monitor traceswo 1125000``. The default for async is 2250000.
 
 Viewers:
-* [bmtrace](https://github.com/compuphase/Black-Magic-Probe-Book) (graphical. windows, ubuntu). Configures bmp and target for you.
+* [bmtrace](https://github.com/compuphase/Black-Magic-Probe-Book) (graphical, windows, ubuntu). Configures bmp and target for you.
 ![](https://github.com/compuphase/Black-Magic-Probe-Book/raw/master/doc/bmtrace.png) 
 * [orbuculum](https://github.com/orbcode/orbuculum) (linux, command line) Advanced. Has gdb init scripts and target c source in the Support/ directory.
 * [swo_listen](https://github.com/blacksphere/blackmagic/blob/master/scripts/swolisten.c) (linux, command line)
