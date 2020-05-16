@@ -29,6 +29,11 @@ You can setup SWO in viewer, debugger, or target.
 As the SWO protocol is unidirectional, if set up is done in code, the logging can be left on in production code (but anyone who connects a wire to the SWO pin can read your logging).
 
 # Black Magic Probe
+BMP receives SWO from the target and sends decoded SWO to a usb serial port, or undecoded SWO to a viewer. Target and probe:
+* must speak the same protocol, async or Manchester
+* at the same speed
+
+
 There are two SWO protocols: Manchester and asynchronous. You can see what protocol your BMP speaks with ``monitor help``. The protocol is listed next to the ``traceswo`` command.
 
 Manchester coding auto-synchronizes. For asynchronous protocol, you have to configure the same baud rate in target and bmp. The default baud rate for async is 2250000.
