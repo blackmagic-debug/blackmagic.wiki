@@ -30,15 +30,15 @@ As the SWO protocol is unidirectional, if set up is done in code, the logging ca
 
 # Black Magic Probe
 BMP receives SWO from the target and sends decoded SWO to a usb serial port, or undecoded SWO to a viewer. Target and probe:
-* must speak the same protocol, async or Manchester
-* at the same speed
+* must speak the same protocol, async (NRZ) or Manchester
+* at the same baud rate
 
 
 There are two SWO protocols: Manchester and asynchronous (aka NRZ). You can see what protocol your BMP speaks with ``monitor help``. The protocol is listed next to the ``traceswo`` command.
 
 Manchester coding auto-synchronizes. For asynchronous protocol, you have to configure the same baud rate in target and bmp. The default baud rate for async is 2250000.
 
-Black Magic Probe can do SWO decoding in the probe itself, or pass the undecodes SWO stream to an external viewer.
+Black Magic Probe can do SWO decoding in the probe itself, or pass the undecoded SWO stream to an external viewer.
 
 ## SWO decoding in BMP
 
@@ -51,7 +51,7 @@ monitor traceswo decode
 ```
 monitor traceswo 450000 decode 0 2
 ```
-sets speed to 4500000 baud, and decodes only channel 0 and 2.
+sets speed to 4500000 baud, and decodes only channels 0 and 2.
 
 The decoded SWO stream is written to the usb uart. Viewing SWO is simply connecting to the usb uart.
 
@@ -79,7 +79,7 @@ monitor traceswo
 The SWO stream is written to the usb trace port. (The usb trace port does not show up in /dev). If using async protocol, you can specify a baud rate: ``monitor traceswo 1125000``. The default for async is 2250000.
 
 Viewers:
-* [bmtrace](https://github.com/compuphase/Black-Magic-Probe-Book) (graphical, windows, ubuntu). Configures bmp and target for you.
+* [bmtrace](https://github.com/compuphase/Black-Magic-Probe-Book) (graphical, windows, ubuntu). Configures bmp and target for you. Windows binaries.
 ![](https://github.com/compuphase/Black-Magic-Probe-Book/raw/master/doc/bmtrace.png) 
 * [orbuculum](https://github.com/orbcode/orbuculum) (linux, command line) Advanced. Has gdb init scripts and target c source in the Support/ directory.
 * [swo_listen](https://github.com/blacksphere/blackmagic/blob/master/scripts/swolisten.c) (linux, command line)
