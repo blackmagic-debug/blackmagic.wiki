@@ -9,5 +9,7 @@ void initialise_monitor_handles(void);
 initialise_monitor_handles();
 ```
 
+Arm Arduino users can use the semihosting library from the Library Manager.
+
 This document describes the low level interface on the ARM side:
 [Semihosting for AArch32 and AArch64](https://static.docs.arm.com/100863/0300/semihosting.pdf)
