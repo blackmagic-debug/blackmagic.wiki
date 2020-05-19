@@ -1,3 +1,5 @@
+With semihosting the target can do keyboard input, screen output, and file I/O on the host.
+
 Standard ARMv6-M/ARMv7-M semihosting is supported, i.e. you can build your application in a special way to have calls to certain functions (`open()`, `close()`, `read()`, `write()`, `lseek()`, `rename()`, `unlink()`,
 `stat()`, `isatty()`, `system()`) executed on the debugging host itself. To make use of these facilities, add `--specs=rdimon.specs` and `-lrdimon` to the linker flags for your firmware.
 
