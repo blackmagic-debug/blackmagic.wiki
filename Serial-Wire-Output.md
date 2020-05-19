@@ -23,8 +23,8 @@ Registers must be set up to configure the SWO pin for output. Different processo
 You can setup SWO in viewer, debugger, or target.
 
 * [bmtrace](https://github.com/compuphase/Black-Magic-Probe-Book) configures target processor in the viewer, button *Configure target*. Supports stm32 and lpc. 
-* [orbuculum](https://github.com/orbcode/orbuculum) has  scripts to configure the target in gdb, and stm32 c source to include in your build.
-* [SerialWireOutput](https://github.com/koendv/SerialWireOutput) arduino library, does stm32 set up in code.
+* [orbuculum](https://github.com/orbcode/orbuculum) has scripts to configure the target in gdb, and stm32 c source to include in your build.
+* [SerialWireOutput](https://github.com/koendv/SerialWireOutput) arduino library, does stm32 set up in code. Userland source for initializing, write() and flush().
 
 As the SWO protocol is unidirectional, if set up is done in code, the logging can be left on in production code (but anyone who connects a wire to the SWO pin can read your logging).
 
