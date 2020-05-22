@@ -26,8 +26,6 @@ You can setup SWO in viewer, debugger, or target.
 * [orbuculum](https://github.com/orbcode/orbuculum) has scripts to configure the target in gdb, and stm32 c source to include in your build.
 * [SerialWireOutput](https://github.com/koendv/SerialWireOutput) arduino library, does stm32 set up in code. Userland source for initializing, write() and flush().
 
-As the SWO protocol is unidirectional, if set up is done in code, the logging can be left on in production code (but anyone who connects a wire to the SWO pin can read your logging).
-
 # Black Magic Probe
 BMP receives SWO from the target and sends decoded SWO to a usb serial port, or undecoded SWO to a viewer. Target and probe:
 * must speak the same protocol, async (NRZ) or Manchester
@@ -42,14 +40,14 @@ Black Magic Probe can do SWO decoding in the probe itself, or pass the undecoded
 
 ## SWO decoding in BMP
 
-You can switch on traveswo decoding in BMP with
+You can switch on traceswo decoding in BMP with
 ```
 monitor traceswo decode
 ```
 
 ``traceswo decode`` defaults to 2250000 baud (if using async) and decoding all channels. If using async, you can specify a baud rate. Optionally you can specify which stimulus channels to decode. Example:
 ```
-monitor traceswo 450000 decode 0 2
+monitor traceswo 4500000 decode 0 2
 ```
 sets speed to 4500000 baud, and decodes only channels 0 and 2.
 
@@ -83,5 +81,5 @@ Viewers:
 ![](https://github.com/compuphase/Black-Magic-Probe-Book/raw/master/doc/bmtrace.png) 
 * [orbuculum](https://github.com/orbcode/orbuculum) (linux, command line) Advanced. Has gdb init scripts and target c source in the Support/ directory.
 * [swo_listen](https://github.com/blacksphere/blackmagic/blob/master/scripts/swolisten.c) (linux, command line)
-* [bmp_traceswo](https://github.com/nickd4/bmp_traceswo) and [bmp_traceswo](https://github.com/tristanseifert/bmp_traceswo) (linux, command line) [detailed write-up](https://github.com/blacksphere/blackmagic/wiki/Serial-Wire-Debug-TRACESWO-support)
+* [bmp_traceswo](https://github.com/nickd4/bmp_traceswo) and [fork](https://github.com/tristanseifert/bmp_traceswo) (linux, command line) [detailed write-up](https://github.com/blacksphere/blackmagic/wiki/Serial-Wire-Debug-TRACESWO-support)
  
