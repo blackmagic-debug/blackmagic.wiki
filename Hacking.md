@@ -21,13 +21,17 @@ git submodule update
 To build the firmware for the standard hardware platform run `make` in the
 top-level directory.  You will require a GCC cross compiler for ARM Cortex-M3 
 targets. A good option is [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded).
-The default makefile assumes the target prefix is `arm-none-eabi-`, but you can override this
-on the command line:
+The default makefile assumes the target prefix is `arm-none-eabi-`. Then only
+```
+make
+```
+is needded. If your compilers uses some other prefix,  you can override this
+on the command line like e.g.:
 ```
 make CROSS_COMPILE=arm-cortexm3-eabi-
 ```
 This will result in binary files:<br>
-`blackmagic` - ELF binary of the Black Magic debug probe.<br>
+`blackmagic.elf` - ELF binary of the Black Magic debug probe.<br>
 `blackmagic.bin` - Flat binary of the Black Magic debug probe, load at `0x8002000`.<br>
 `blackmagic_dfu` - ELF binary of the Black Magic DFU bootloader.<br>
 `blackmagic_dfu.bin` - Flat binary of the DFU bootloader, load at `0x8000000`.<br>
@@ -35,27 +39,29 @@ This will result in binary files:<br>
 ###  Alternative Hardware
 
 A number of users have contributed alternative hardware designs that are compatible with the native firmware.
-Some of these designs are in the [hardware repo](https://github.com/blacksphere/blackmagic-hardware/tree/master/contrib).  Check the README files for details.
-
-There have also been efforts to port the firmware to other hardware platforms, most notably the ST-Link and discovery boards, as these are very cheap and common.  See [this tutorial](http://embdev.net/articles/STM_Discovery_as_Black_Magic_Probe).
+Some of these designs are in the [hardware repo](https://github.com/blacksphere/blackmagic-hardware/tree/master/contrib).  Check the README files for details. E.g. to compile a BMP for an STLINKV2 to run as alternative to the ST firmware, compile
+```
+make PROBE_HOST=stlink ST_BOOTLOADER=1"
+```
+replug the STLink to get into the bootlaoder and load with [stlink-tools] (https://github.com/jeanthom/stlink-tool)
+```
+stlink-tools blackmagic.bin
+```
 
 ### Building on Windows
 Sid Price wrote a detailed step by step guide describing [how to set up CygWin and compile the Black Magic Probe firmware](http://www.sidprice.com/2018/05/23/cortex-m-debugging-probe/).
 
-###  Compiling as a PC application using FT2232 hardware 
-The Black Magic application can also be compiled as a native PC application
-which will use an FT2232 device to implement the physical JTAG interface.
-This is not the intended mode of operation, but is useful for debugging,
-experimentation, and if you don't have the actual hardware. Pending patches (May 2018) bring programming speed for MPSSE FTDI devices to similar speed as the original BMP.
+###  Compiling as a PC application 
+The Black Magic application can also be compiled as a native PC application.
+Supported probes are BMP (with recent firmware), StlinkV2/3, FTDI-MPSSE probes, JLINK and CMSIS-Dap.
 
 Compile the application with the command:
 ```
-make PROBE_HOST=libftdi
+make PROBE_HOST=hosted
 ```
-Running the application `blackmagic -c <cable>` will start a GDB server on TCP port 2000. `<cable>` is a string identifier for your particular FTDI JTAG cable.  See [src/platforms/libftdi/platform.c](https://github.com/blacksphere/blackmagic/blob/master/src/platforms/libftdi/platform.c#L44) for valid options.
 
 ### Enabling DEBUG() messages
-First compile in the debug messages when building the firmware:
+Easiest way is to compile a PC-hosted BMP. Run blackmagic -v 1 so that all infos are printed on the controlling terminal. Argument to -v is a bitmask, with -v 31 very verbose. If you do not succeed in compiling PC-hosted, use following steps as a last resort to compile in the debug messages when building the firmware:
 ```
 make ENABLE_DEBUG=1
 ```
@@ -68,9 +74,9 @@ The debug messages appear on the debug UART. On a BMP the USB UART device is use
 screen /dev/ttyACM2 115200
 ```
 ### Updating firmware
-For native platform or as long as no STM32F103x8 is involved, any dfu tool is usable. BMP itself provides the upgrade utility to compile a program that when run updates the firmware in the upgrade directory and a python uploader stm32_mem.py in the script directory.
-```
-To handle a STM32F103x8 as STM32F103xB, use scripts/stm32_mem.py, a python (still 2) application
+For native platform or as long as no STM32F103x8 is involved, any dfu tool is usable. BMP itself provides the blackmagic_upgrade utility to compile a program that when run updates the firmware in the upgrade directory and additional a python2 uploader stm32_mem.py in the script directory.
+
+To handle a STM32F103x8 as STM32F103xB, use scripts/stm32_mem.py, a python2 application
 
 Upgrade procedure with stm32_mem.py
 * Build the firmware according your needs or use the daily compilation
