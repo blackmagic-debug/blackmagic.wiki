@@ -41,7 +41,7 @@ This will result in binary files:<br>
 A number of users have contributed alternative hardware designs that are compatible with the native firmware.
 Some of these designs are in the [hardware repo](https://github.com/blacksphere/blackmagic-hardware/tree/master/contrib).  Check the README files for details. E.g. to compile a BMP for an STLINKV2 to run as alternative to the ST firmware, compile
 ```
-make PROBE_HOST=stlink ST_BOOTLOADER=1"
+make PROBE_HOST=stlink ST_BOOTLOADER=1
 ```
 replug the STLink to get into the bootlaoder and load with [stlink-tools] (https://github.com/jeanthom/stlink-tool)
 ```
