@@ -73,6 +73,7 @@ The debug messages appear on the debug UART. On a BMP the USB UART device is use
 ```
 screen /dev/ttyACM2 115200
 ```
+Exit the screen session by type crt-a + ctl-\\.
 ### Updating firmware
 For native platform or as long as no STM32F103x8 is involved, any dfu tool is usable. BMP itself provides the blackmagic_upgrade utility to compile a program that when run updates the firmware in the upgrade directory and additional a python2 uploader stm32_mem.py in the script directory.
 
