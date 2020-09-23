@@ -82,3 +82,6 @@ To handle a STM32F103x8 as STM32F103xB, use scripts/stm32_mem.py, a python2 appl
 Upgrade procedure with stm32_mem.py
 * Build the firmware according your needs or use the daily compilation
 * Run scripts/stm32_mem.py src/blackmagic.bin (or where the downloaded binary is located)
+
+### Checks before providing pull requests
+Before providing a pull request, please check and remove trailing whitespace: git rebase --whitespace=fix ... Test that all platforms compile: cd src; make all_platforms. As long as your patch request is not applied and you detect an error or omission in an earlier step not yet applied, consider rewriting the history (git rebase -i ...) to correct in the first place and not adding the correction as a patch on top.
