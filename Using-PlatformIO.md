@@ -38,7 +38,7 @@ board = ...
 debug_tool = blackmagic
 upload_protocol = blackmagic
 upload_port = !!!UPDATE_ME!!!
-debug_port = !!!UPDATE_ME!!!
+monitor_port = !!!UPDATE_ME!!!
 ```
 
 4. Start debug session:
