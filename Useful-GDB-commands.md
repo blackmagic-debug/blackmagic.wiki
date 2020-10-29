@@ -60,6 +60,7 @@ attach <n>
 ```
 Attach GDB to a target device connected to the Black Magic Probe.  The argument must be a target id displayed in the output of one of the monitor commands above.  Attaching will not reset the target, for that use the `run` or `start` commands.
 
+### Enabling access to memory mapped IO from GDB
 ```
 set mem inaccessible-by-default off
 ```
