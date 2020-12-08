@@ -109,7 +109,8 @@ This solution is known to work on the LPC8xx/LPC11xx families of chips. If you a
 
 ### It's annoying to look up an always-changing device name on Linux.
 
-Create a file named `/etc/udev/rules.d/99-blackmagic.rules` with the following contents:
+Use the bmp devices created under /dev/serial/by-id/usb-Black_Sp...-if00 or 
+create a file named `/etc/udev/rules.d/99-blackmagic.rules` with the following contents:
 
     # Black Magic Probe
     # there are two connections, one for GDB and one for uart debugging
