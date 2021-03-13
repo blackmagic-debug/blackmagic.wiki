@@ -57,7 +57,7 @@ By buying the official hardware you are supporting the continued development of 
  * Hydrabus(?) (PROBE_HOST=hydrabus)
  * TM4C(?) (PROBE_HOST=tm4c)
  
- * blackmagic_hosted (PROBE_HOST=pc-hosted) connected to a firmware BMP dongle allows to run and develop anything beside the basic communication on the PC with debug output and debugging BMP itself on the PC
+ * BMP firmware dongles, FTDI adapters, CMSIS-DAP, Jlink(slow) and StlinkV2/3 (only STM devices) with blackmagic_hosted (PROBE_HOST=pc-hosted). Run and develop anything beside the basic JTAG/SWD communication on the PC with debug output and debugging BMP itself on the PC. Command line interaction e.g for flashing ("blackmagic <file.bin>") is provided beside starting the gdb server on the PC ("balckmagic")
 
 ## Contact:
 * If you have questions or suggestions feel free to join us in our chat [![Discord](https://img.shields.io/discord/613131135903596547?logo=discord)](https://discord.gg/P7FYThy)
