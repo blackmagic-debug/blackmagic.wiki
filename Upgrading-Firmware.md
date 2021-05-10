@@ -1,5 +1,8 @@
 # Native Hardware
-If you have one of the native hardware Black Magic Probes the process of upgrading the firmware is as follows:
+If you have one of the BMP firmware Black Magic Probes the preferred process of upgrading the firmware is by using the python3 script stm32-mem like <br>
+ "cd src && make <PROBE_HOST=...> && ../scripts/stm32-mem.py blackmagic.bin"
+
+As fallback, older dfu-utils can be used. Recent dfu-utils require additional setup not yet provided in the makefile.
 
 # Linux / MacOS
 ## DFU-Util
