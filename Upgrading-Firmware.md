@@ -1,6 +1,8 @@
 # Native Hardware
-If you have a BMP firmware Black Magic Probes with BMP boolloader, preferred process to upgrade the firmware is by using the python3 script stm32-mem like <br>
- "cd blackmagic && scripts/stm32-mem.py blackmagic.bin"
+If you have a BMP firmware Black Magic Probes with BMP bootloader, preferred process to upgrade the firmware is by using the python3 script stm32-mem like <br>
+```
+cd blackmagic && scripts/stm32-mem.py blackmagic.bin
+```
 
 For firmware BMPs with ST bootloader or as fallback, dfu-utils can be used. v0.10 on windows misbehaves, use recent git, v0.9 or v0.11 when released.
 
