@@ -10,7 +10,7 @@ For firmware BMPs with BMP bootloader or as fallback, dfu-utils can be used. Som
 ## DFU-Util
 
 Download or compile a Black Magic Probe (BMP) firmware. Regarding firmware selection:
-* As of this writing, the latest stable release is 1.6.1, check [this page](https://github.com/blacksphere/blackmagic/releases) for updates.
+* As of this writing, the latest stable release is 1.7.1, check [this page](https://github.com/blacksphere/blackmagic/releases) for updates.
 * The 1.6.1 release is quite old and does not support all targets. It also has subtle issues that can be confusing, e.g. on certain ARM chips if you modify data in memory while execution is stopped and then continue execution, the old data will be effective, since the necessary commands to flush the cache are not in the 1.6.1 stable release.
 * Use the daily build at [this link](http://builds.blacksphere.co.nz/blackmagic/blackmagic-native.bin), which is current at the time of writing. To check if it is still current, download the file `blackmagic-native.bin` and run the command `strings blackmagic-native.bin |grep "Black Magic Probe (Firmware"` on it to see the corresponding git commit hash.
 * If you use the daily build, expect that there could be issues, and please report any issues [here](https://github.com/blacksphere/blackmagic/issues) so that they can be fixed.
