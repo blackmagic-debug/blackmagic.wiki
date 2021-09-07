@@ -15,13 +15,15 @@ Memory map and flash programming are supported for these specific implementation
 * `msp432.c`: MSP432P401
 * `nrf51.c`: Nordic nRF51, nRF52
 * `nxpke04.c`: Kinetis KE04
+* `rp.c`: Raspberry RP20240
 * `sam3x.c`: Atmel SAM3N, SAM3X, SAM3S, SAM3U, SAM4S
 * `sam4l.c`: Atmel SAM4L
 * `samd.c`: Atmel SAM D20, D21
-* `samd5.c`: Atmel SAM51
+* `samx5x.c`: Atmel SAMx5xqq
 * `samdx5x.c`:Atmel SAMD5x/E5x
 * `stm32f1.c`: ST Microelectronics STM32F0, STM32F1, STM32F3
 * `stm32f4.c`: ST Microelectronics STM32F2, STM32F4, STM32F7
+* `stm32g0.c`: ST Microelectronics G0
 * `stm32h7.c`: ST Microelectronics H7
 * `stm32l0.c`: ST Microelectronics STM32L0, STM32L1
 * `stm32l4.c`: ST Microelectronics STM32L4, STM32G0, STM32G4
