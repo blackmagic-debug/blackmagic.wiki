@@ -142,6 +142,8 @@ In gdb on the remote machine, connect with `target extended-remote hostname:2000
 
 Yes, under normal operations the Black Magic Probe V2.1 is drawing 30-60mA. When using the `tpwr` functionality to supply power to a target like the 1Bitsy it can draw up to 120mA resulting in 0.6W of dissipated heat. The voltage regulator can heat up to 75°C under normal operations, it is rated for up to 125°C.
 
+The problem is fixes with firmware newer than Dec. 16 2020.
+
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/blacksphere/blackmagic/images/BMP_V2_1_heat_image.jpg" width="50%"></p>
 
 ### How does the Black Magic Probe compare to the ST-Link programmer?
