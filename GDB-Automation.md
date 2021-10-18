@@ -183,3 +183,14 @@ echo "Upload success!!!"
 # Finished flashing success! Lets make some more sound!
 shell paplay /usr/share/sounds/ubuntu/stereo/system-ready.ogg
 ```
+
+# Auto-detecting the GDB port in Windows PowerShell
+
+It is not ideal to have to manually determine the serial port name and type it into the script invocation each time. The following command in Windows PowerShell will detect the GDB port and set an environment variable, which can then be used to call GDB.
+
+```
+Get-CimInstance -ClassName Win32_SerialPort -Filter "PNPDeviceID like 'USB\\VID_1D50&PID_6018&MI_00%'" | `
+  Select -ExpandProperty DeviceID | Set-Variable -Name BMP_GDB_PORT
+
+echo $BMP_GDB_PORT
+```
