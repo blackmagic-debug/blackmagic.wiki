@@ -22,6 +22,8 @@ Before, make sure you have an OTP only binary data. The next chapter can help yo
 
 STM32G0 non reversible operations (currently Read Out Protection level 2 and OTP programming) are protected with an `irreversible enable|disable` monitor command.
 
+Note: this monitor command may change any time in the future.
+
 Then, the start address of the OTP write has to be explicitly specified to prevent blackmagic from defaulting to 0x08000000 main flash start.
 
 Note that any multiple of 8 bytes sized data can be written to an 8-byte aligned _free_ address (not already programmed with non 0xFF data).
