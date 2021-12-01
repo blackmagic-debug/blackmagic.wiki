@@ -10,7 +10,7 @@ As of current master branch (November 2021), OTP programming is only supported f
 
 It is _not recommended_ to write the OTP area from GDB for at least two reasons:
 
-* Due to a different page/block size of the OTP area compared to the main flash program memory, one can notice ARM GDB's unexpected behaviour (as of version 8) in case of programming a file linked with heterogeneous sections (in particular, some program code sections appear split when sent over the debug probe). Programming such a file will probably fail.
+* Due to a different page/block size of the OTP area compared to the main flash program memory, one can notice ARM GDB's unexpected behaviour (as of version 8) in case of programming a file to areas with heterogeneous block sizes (in particular, some program code sections appear split when sent over the debug probe). Programming such a file will probably fail.
 
 * OTP is by definition programmed once whereas GDB usage is likely to happen several times, especially invoking its `load` operation which would attempt to write the OTP area as many times as debugging a new firmware.
 
