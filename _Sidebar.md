@@ -12,7 +12,10 @@
 * [TRACESWO support](https://github.com/blacksphere/blackmagic/wiki/Serial-Wire-Debug-TRACESWO-support)
   * [Serial-Wire-Output](https://github.com/blacksphere/blackmagic/wiki/Serial-Wire-Output)
 * [Using PlatformIO](https://github.com/blacksphere/blackmagic/wiki/Using-PlatformIO)
-* [Target specific usage](https://github.com/blacksphere/blackmagic/wiki/Target-specific-usage)
+
+**Target specific usage**
+* [STM32](https://github.com/blackmagic-debug/blackmagic/wiki/STM32)
+* [SAM3X/4X/X7X](https://github.com/blackmagic-debug/blackmagic/wiki/SAM)
 
 **Hacking**
 * [Contributing](https://github.com/blacksphere/blackmagic/wiki/Contributing)
