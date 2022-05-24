@@ -15,7 +15,7 @@
 
 **Target specific usage**
 * [STM32](https://github.com/blackmagic-debug/blackmagic/wiki/STM32)
-* [SAM3X/4X/X7X](https://github.com/blackmagic-debug/blackmagic/wiki/SAM)
+* [SAM3X/4X/X7X](https://github.com/blackmagic-debug/blackmagic/wiki/SAM3X-4X-X7X)
 
 **Hacking**
 * [Contributing](https://github.com/blacksphere/blackmagic/wiki/Contributing)
