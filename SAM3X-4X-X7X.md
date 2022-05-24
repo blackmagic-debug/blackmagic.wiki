@@ -1,3 +1,6 @@
+Black Magic Probe supports a lot of targets from many manufacturers.
+Despite the effort to provide a unified way of handling the targets, some specificities exist.
+This page documents some of them.
 
 ## Commands
 
