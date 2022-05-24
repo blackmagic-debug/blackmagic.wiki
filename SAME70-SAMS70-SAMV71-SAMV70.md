@@ -43,7 +43,9 @@ GPNVM: 0x000001C0
 |           |                     | 1: Flash                                    |
 | 5:2       | Free                |                                             |
 | 6         | Reserved            |                                             |
-| 8:7       | TCM configuration   | 00: 0 Kbytes DTCM + 0 Kbytes ITCM (default) |
+| 8:7*      | TCM configuration   | 00: 0 Kbytes DTCM + 0 Kbytes ITCM (default) |
 |           |                     | 01: 32 Kbytes DTCM + 32 Kbytes ITCM         |
 |           |                     | 10: 64 Kbytes DTCM + 64 Kbytes ITCM         |
 |           |                     | 11: 128 Kbytes DTCM + 128 Kbytes ITCM       |
+
+`*Note: these bits only take effect after a reset, changing this via th gpnvm command will reset the target automatically`
