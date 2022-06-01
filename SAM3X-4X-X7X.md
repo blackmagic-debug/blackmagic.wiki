@@ -53,4 +53,4 @@ SAMX7X
 |           |                     | 10: 64 Kbytes DTCM + 64 Kbytes ITCM         |
 |           |                     | 11: 128 Kbytes DTCM + 128 Kbytes ITCM       |
 
-`*Note: these bits only take effect after a reset, changing this via th gpnvm command will reset the target automatically`
+`*Note: these bits only take effect after a reset, changing them via the gpnvm command will reset the target automatically`
