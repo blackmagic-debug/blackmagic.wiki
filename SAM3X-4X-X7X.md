@@ -2,9 +2,6 @@ Black Magic Probe supports a lot of targets from many manufacturers.
 Despite the effort to provide a unified way of handling the targets, some specificities exist.
 This page documents some of them.
 
-| :exclamation: WIP pending merge of [#1021](https://github.com/blackmagic-debug/blackmagic/pull/1021) |
-|------------------------------------------------------------------------------------------------------|
-
 ## Commands
 
 ### gpnvm (get|set)
@@ -40,6 +37,8 @@ GPNVM: 0x000001C0
 ```
 
 #### Bits
+
+SAMX7X
 
 | GPNVM Bit | Function            | Values                                      |
 |-----------|---------------------|---------------------------------------------|
