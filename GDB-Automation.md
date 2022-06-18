@@ -61,7 +61,7 @@ BMP_PORT ?= /dev/ttyACM0
 
 ```
 
-This is a very simple flash target. It assumes that your binary target ends with `.elf` suffix. You can call the target by runining `make flash` and it will build the `yourbinary.elf`, flash it and test that the flash worked out.
+This is a very simple flash target. It assumes that your binary target ends with `.elf` suffix. You can call the target by running `make flash` and it will build the `yourbinary.elf`, flash it and test that the flash worked out.
 
 You can also call the target providing a different Black Magic Probe GDB serial port by calling for example: `make flash BMP_PORT=/dev/cu.usbmodemXXXXXXX1` on Mac OS.
 
