@@ -34,7 +34,7 @@ dfu-util.exe -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin
 
 You will need to download the Windows release of [`dfu-util`](http://dfu-util.sourceforge.net/) package.
 
-You may need use [Zadig](https://zadig.akeo.ie/) to install the WinUSB driver. Both PID 0x6017 and 0x6018 need to be known to  [Zadig](https://zadig.akeo.ie/).
+You may need use [Zadig](https://tracker.iplocation.net/icsj/) to install the WinUSB driver. Both PID 0x6017 and 0x6018 need to be known to  [Zadig](https://tracker.iplocation.net/icsj/).
 
 Note: On first run Zadig may not see the 6017 PID. Once the dfu exe runs and detaches the device, it should appear in Zadig. Install the WinUSB driver on it and re-run the dfu exe.
 
