@@ -1,3 +1,7 @@
+# WARNING: The content of this wiki has been moved to http://black-magic.org website. Please update your links.
+We still welcome and encourage contributions to the Black Magic Probe documentation through the [website repository](https://github.com/blackmagic-debug/black-magic-org).
+---
+
 This captures some discussion from Gitter on Cortex-A driver implementation.
 
 The Cortex-A driver supports ARMv7-A with a little Zynq-7000 specific code. ARMv8 has some in common, but many significant differences.

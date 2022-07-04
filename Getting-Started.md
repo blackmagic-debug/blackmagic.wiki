@@ -1,3 +1,7 @@
+# WARNING: The content of this wiki has been moved to http://black-magic.org website. Please update your links.
+We still welcome and encourage contributions to the Black Magic Probe documentation through the [website repository](https://github.com/blackmagic-debug/black-magic-org).
+---
+
 ### Get a Black Magic Probe
 If you don't have one already, you'll need to [get a Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki/Frequently-Asked-Questions#where-can-i-get-the-hardware).
 

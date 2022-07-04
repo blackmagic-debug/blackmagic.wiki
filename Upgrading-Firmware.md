@@ -1,3 +1,7 @@
+# WARNING: The content of this wiki has been moved to http://black-magic.org website. Please update your links.
+We still welcome and encourage contributions to the Black Magic Probe documentation through the [website repository](https://github.com/blackmagic-debug/black-magic-org).
+---
+
 # Native Hardware
 If you have a BMP firmware Black Magic Probes with BMP bootloader, preferred process to upgrade the firmware is by using the python3 script stm32-mem like <br>
 ```

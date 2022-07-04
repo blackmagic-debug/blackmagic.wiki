@@ -1,3 +1,7 @@
+# WARNING: The content of this wiki has been moved to http://black-magic.org website. Please update your links.
+We still welcome and encourage contributions to the Black Magic Probe documentation through the [website repository](https://github.com/blackmagic-debug/black-magic-org).
+---
+
 With semihosting the target can do keyboard input, screen output, and file I/O on the host.
 
 Standard ARMv6-M/ARMv7-M semihosting is supported, i.e. you can build your application in a special way to have calls to certain functions (`open()`, `close()`, `read()`, `write()`, `lseek()`, `rename()`, `unlink()`,

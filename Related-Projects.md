@@ -1,3 +1,7 @@
+# WARNING: The content of this wiki has been moved to http://black-magic.org website. Please update your links.
+We still welcome and encourage contributions to the Black Magic Probe documentation through the [website repository](https://github.com/blackmagic-debug/black-magic-org).
+---
+
 Projects useful to BMP users:
 - [atom-gdb-debugger](https://atom.io/packages/atom-gdb-debugger) - GDB integration for Github's [Atom editor](https://atom.io/)
 - [gcc-arm-embedded](https://launchpad.net/gcc-arm-embedded) - GNU ARM Embedded Toolchain

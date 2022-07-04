@@ -1,3 +1,7 @@
+# WARNING: The content of this wiki has been moved to http://black-magic.org website. Please update your links.
+We still welcome and encourage contributions to the Black Magic Probe documentation through the [website repository](https://github.com/blackmagic-debug/black-magic-org).
+---
+
 The Black Magic Probe consists of both hardware and firmware components.  Both are under open-source licenses and available on Github.
 - Firmware: https://github.com/blacksphere/blackmagic (GPLv3)
 - Hardware: https://github.com/blacksphere/blackmagic-hardware (CC-BY-SA)
